@@ -1,0 +1,3811 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "numbers",
+      "name": "Számok",
+      "group": "Alapismeretek"
+    },
+    {
+      "id": "dates",
+      "name": "Dátumok és időpontok",
+      "group": "Alapismeretek"
+    },
+    {
+      "id": "colors",
+      "name": "Színek",
+      "group": "Alapismeretek"
+    },
+    {
+      "id": "family",
+      "name": "Család és kapcsolatok",
+      "group": "Hétköznapi szókincs"
+    },
+    {
+      "id": "food",
+      "name": "Ételek és italok",
+      "group": "Hétköznapi szókincs"
+    },
+    {
+      "id": "travel",
+      "name": "Utazás",
+      "group": "Hétköznapi szókincs"
+    },
+    {
+      "id": "work",
+      "name": "Munka",
+      "group": "Hétköznapi szókincs"
+    },
+    {
+      "id": "home",
+      "name": "Otthon",
+      "group": "Hétköznapi szókincs"
+    },
+    {
+      "id": "hobbies",
+      "name": "Hobbik és sport",
+      "group": "Hétköznapi szókincs"
+    },
+    {
+      "id": "shopping",
+      "name": "Vásárlás és pénz",
+      "group": "Hétköznapi szókincs"
+    },
+    {
+      "id": "health",
+      "name": "Emberi test és egészség",
+      "group": "Hétköznapi szókincs"
+    },
+    {
+      "id": "clothing",
+      "name": "Ruházat és megjelenés",
+      "group": "Hétköznapi szókincs"
+    },
+    {
+      "id": "nature",
+      "name": "Időjárás és természet",
+      "group": "Hétköznapi szókincs"
+    },
+    {
+      "id": "city",
+      "name": "Város és közlekedés",
+      "group": "Hétköznapi szókincs"
+    },
+    {
+      "id": "education",
+      "name": "Oktatás és tanulás",
+      "group": "Hétköznapi szókincs"
+    },
+    {
+      "id": "emotions",
+      "name": "Érzelmek és személyiség",
+      "group": "Hétköznapi szókincs"
+    },
+    {
+      "id": "technology",
+      "name": "Technológia és kommunikáció",
+      "group": "Hétköznapi szókincs"
+    },
+    {
+      "id": "routine",
+      "name": "Napi rutin",
+      "group": "Hétköznapi szókincs"
+    },
+    {
+      "id": "verbs",
+      "name": "Igék",
+      "group": "Nyelvi építőelemek"
+    },
+    {
+      "id": "adjectives",
+      "name": "Melléknevek",
+      "group": "Nyelvi építőelemek"
+    },
+    {
+      "id": "conjunctions",
+      "name": "Kötőszavak és mondatkapcsolók",
+      "group": "Nyelvi építőelemek"
+    },
+    {
+      "id": "questions",
+      "name": "Kérdőszavak",
+      "group": "Nyelvi építőelemek"
+    },
+    {
+      "id": "prepositions",
+      "name": "Elöljárószavak",
+      "group": "Nyelvi építőelemek"
+    },
+    {
+      "id": "pronouns",
+      "name": "Névmások és determinánsok",
+      "group": "Nyelvi építőelemek"
+    },
+    {
+      "id": "adverbs",
+      "name": "Határozószavak",
+      "group": "Nyelvi építőelemek"
+    },
+    {
+      "id": "expressions",
+      "name": "Hétköznapi kifejezések",
+      "group": "Kifejezések"
+    },
+    {
+      "id": "proverbs",
+      "name": "Közmondások és szólások",
+      "group": "Kifejezések"
+    },
+    {
+      "id": "sentences",
+      "name": "Mondatalkotás",
+      "group": "Mondatalkotás"
+    }
+  ],
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "items": [
+    {
+      "id": "numbers-001",
+      "cat": "numbers",
+      "level": "A1",
+      "es": "cero",
+      "hu": "0"
+    },
+    {
+      "id": "numbers-002",
+      "cat": "numbers",
+      "level": "A1",
+      "es": "uno",
+      "hu": "1"
+    },
+    {
+      "id": "numbers-003",
+      "cat": "numbers",
+      "level": "A1",
+      "es": "dos",
+      "hu": "2"
+    },
+    {
+      "id": "numbers-004",
+      "cat": "numbers",
+      "level": "A1",
+      "es": "tres",
+      "hu": "3"
+    },
+    {
+      "id": "numbers-005",
+      "cat": "numbers",
+      "level": "A1",
+      "es": "diez",
+      "hu": "10"
+    },
+    {
+      "id": "numbers-006",
+      "cat": "numbers",
+      "level": "A1",
+      "es": "quince",
+      "hu": "15"
+    },
+    {
+      "id": "numbers-007",
+      "cat": "numbers",
+      "level": "A1",
+      "es": "veinte",
+      "hu": "20"
+    },
+    {
+      "id": "numbers-008",
+      "cat": "numbers",
+      "level": "A1",
+      "es": "treinta",
+      "hu": "30"
+    },
+    {
+      "id": "numbers-009",
+      "cat": "numbers",
+      "level": "A1",
+      "es": "cien",
+      "hu": "100"
+    },
+    {
+      "id": "numbers-010",
+      "cat": "numbers",
+      "level": "A1",
+      "es": "mil",
+      "hu": "1000"
+    },
+    {
+      "id": "dates-001",
+      "cat": "dates",
+      "level": "A1",
+      "es": "lunes",
+      "hu": "hétfő"
+    },
+    {
+      "id": "dates-002",
+      "cat": "dates",
+      "level": "A1",
+      "es": "martes",
+      "hu": "kedd"
+    },
+    {
+      "id": "dates-003",
+      "cat": "dates",
+      "level": "A1",
+      "es": "miércoles",
+      "hu": "szerda"
+    },
+    {
+      "id": "dates-004",
+      "cat": "dates",
+      "level": "A1",
+      "es": "jueves",
+      "hu": "csütörtök"
+    },
+    {
+      "id": "dates-005",
+      "cat": "dates",
+      "level": "A1",
+      "es": "viernes",
+      "hu": "péntek"
+    },
+    {
+      "id": "dates-006",
+      "cat": "dates",
+      "level": "A1",
+      "es": "sábado",
+      "hu": "szombat"
+    },
+    {
+      "id": "dates-007",
+      "cat": "dates",
+      "level": "A1",
+      "es": "domingo",
+      "hu": "vasárnap"
+    },
+    {
+      "id": "dates-008",
+      "cat": "dates",
+      "level": "A1",
+      "es": "enero",
+      "hu": "január"
+    },
+    {
+      "id": "dates-009",
+      "cat": "dates",
+      "level": "A1",
+      "es": "febrero",
+      "hu": "február"
+    },
+    {
+      "id": "dates-010",
+      "cat": "dates",
+      "level": "A1",
+      "es": "hoy",
+      "hu": "ma"
+    },
+    {
+      "id": "dates-011",
+      "cat": "dates",
+      "level": "A1",
+      "es": "mañana",
+      "hu": "holnap"
+    },
+    {
+      "id": "dates-012",
+      "cat": "dates",
+      "level": "A1",
+      "es": "ayer",
+      "hu": "tegnap"
+    },
+    {
+      "id": "dates-013",
+      "cat": "dates",
+      "level": "A2",
+      "es": "a mediodía",
+      "hu": "délben"
+    },
+    {
+      "id": "dates-014",
+      "cat": "dates",
+      "level": "A2",
+      "es": "a medianoche",
+      "hu": "éjfélkor"
+    },
+    {
+      "id": "dates-015",
+      "cat": "dates",
+      "level": "A2",
+      "es": "anteayer",
+      "hu": "tegnapelőtt"
+    },
+    {
+      "id": "dates-016",
+      "cat": "dates",
+      "level": "A2",
+      "es": "pasado mañana",
+      "hu": "holnapután"
+    },
+    {
+      "id": "colors-001",
+      "cat": "colors",
+      "level": "A1",
+      "es": "rojo",
+      "hu": "piros"
+    },
+    {
+      "id": "colors-002",
+      "cat": "colors",
+      "level": "A1",
+      "es": "azul",
+      "hu": "kék"
+    },
+    {
+      "id": "colors-003",
+      "cat": "colors",
+      "level": "A1",
+      "es": "verde",
+      "hu": "zöld"
+    },
+    {
+      "id": "colors-004",
+      "cat": "colors",
+      "level": "A1",
+      "es": "amarillo",
+      "hu": "sárga"
+    },
+    {
+      "id": "colors-005",
+      "cat": "colors",
+      "level": "A1",
+      "es": "negro",
+      "hu": "fekete"
+    },
+    {
+      "id": "colors-006",
+      "cat": "colors",
+      "level": "A1",
+      "es": "blanco",
+      "hu": "fehér"
+    },
+    {
+      "id": "colors-007",
+      "cat": "colors",
+      "level": "A1",
+      "es": "gris",
+      "hu": "szürke"
+    },
+    {
+      "id": "colors-008",
+      "cat": "colors",
+      "level": "A1",
+      "es": "rosa",
+      "hu": "rózsaszín"
+    },
+    {
+      "id": "colors-009",
+      "cat": "colors",
+      "level": "A1",
+      "es": "naranja",
+      "hu": "narancssárga"
+    },
+    {
+      "id": "colors-010",
+      "cat": "colors",
+      "level": "A1",
+      "es": "marrón",
+      "hu": "barna"
+    },
+    {
+      "id": "colors-011",
+      "cat": "colors",
+      "level": "A2",
+      "es": "morado",
+      "hu": "lila"
+    },
+    {
+      "id": "colors-012",
+      "cat": "colors",
+      "level": "A2",
+      "es": "azul claro",
+      "hu": "világoskék"
+    },
+    {
+      "id": "colors-013",
+      "cat": "colors",
+      "level": "A2",
+      "es": "verde oscuro",
+      "hu": "sötétzöld"
+    },
+    {
+      "id": "colors-014",
+      "cat": "colors",
+      "level": "B1",
+      "es": "turquesa",
+      "hu": "türkiz"
+    },
+    {
+      "id": "colors-015",
+      "cat": "colors",
+      "level": "B1",
+      "es": "granate",
+      "hu": "bordó"
+    },
+    {
+      "id": "family-001",
+      "cat": "family",
+      "level": "A1",
+      "es": "la madre",
+      "hu": "anya"
+    },
+    {
+      "id": "family-002",
+      "cat": "family",
+      "level": "A1",
+      "es": "el padre",
+      "hu": "apa"
+    },
+    {
+      "id": "family-003",
+      "cat": "family",
+      "level": "A1",
+      "es": "el hermano",
+      "hu": "fiútestvér"
+    },
+    {
+      "id": "family-004",
+      "cat": "family",
+      "level": "A1",
+      "es": "la hermana",
+      "hu": "lánytestvér"
+    },
+    {
+      "id": "family-005",
+      "cat": "family",
+      "level": "A1",
+      "es": "el hijo",
+      "hu": "fiúgyermek"
+    },
+    {
+      "id": "family-006",
+      "cat": "family",
+      "level": "A1",
+      "es": "la hija",
+      "hu": "lánygyermek"
+    },
+    {
+      "id": "family-007",
+      "cat": "family",
+      "level": "A1",
+      "es": "la abuela",
+      "hu": "nagymama"
+    },
+    {
+      "id": "family-008",
+      "cat": "family",
+      "level": "A1",
+      "es": "el abuelo",
+      "hu": "nagypapa"
+    },
+    {
+      "id": "family-009",
+      "cat": "family",
+      "level": "A1",
+      "es": "el amigo",
+      "hu": "barát"
+    },
+    {
+      "id": "family-010",
+      "cat": "family",
+      "level": "A1",
+      "es": "la pareja",
+      "hu": "pár"
+    },
+    {
+      "id": "family-011",
+      "cat": "family",
+      "level": "A2",
+      "es": "el suegro",
+      "hu": "após"
+    },
+    {
+      "id": "family-012",
+      "cat": "family",
+      "level": "A2",
+      "es": "la nuera",
+      "hu": "meny"
+    },
+    {
+      "id": "family-013",
+      "cat": "family",
+      "level": "A2",
+      "es": "el sobrino",
+      "hu": "unokaöcs"
+    },
+    {
+      "id": "family-014",
+      "cat": "family",
+      "level": "B1",
+      "es": "el parentesco",
+      "hu": "rokonság"
+    },
+    {
+      "id": "family-015",
+      "cat": "family",
+      "level": "B1",
+      "es": "la convivencia",
+      "hu": "együttélés"
+    },
+    {
+      "id": "food-001",
+      "cat": "food",
+      "level": "A1",
+      "es": "la manzana",
+      "hu": "alma"
+    },
+    {
+      "id": "food-002",
+      "cat": "food",
+      "level": "A1",
+      "es": "el pan",
+      "hu": "kenyér"
+    },
+    {
+      "id": "food-003",
+      "cat": "food",
+      "level": "A1",
+      "es": "el agua",
+      "hu": "víz"
+    },
+    {
+      "id": "food-004",
+      "cat": "food",
+      "level": "A1",
+      "es": "la leche",
+      "hu": "tej"
+    },
+    {
+      "id": "food-005",
+      "cat": "food",
+      "level": "A1",
+      "es": "el arroz",
+      "hu": "rizs"
+    },
+    {
+      "id": "food-006",
+      "cat": "food",
+      "level": "A1",
+      "es": "el queso",
+      "hu": "sajt"
+    },
+    {
+      "id": "food-007",
+      "cat": "food",
+      "level": "A1",
+      "es": "el pollo",
+      "hu": "csirke"
+    },
+    {
+      "id": "food-008",
+      "cat": "food",
+      "level": "A1",
+      "es": "la patata",
+      "hu": "burgonya"
+    },
+    {
+      "id": "food-009",
+      "cat": "food",
+      "level": "A1",
+      "es": "el café",
+      "hu": "kávé"
+    },
+    {
+      "id": "food-010",
+      "cat": "food",
+      "level": "A1",
+      "es": "el tomate",
+      "hu": "paradicsom"
+    },
+    {
+      "id": "food-011",
+      "cat": "food",
+      "level": "A2",
+      "es": "el desayuno",
+      "hu": "reggeli"
+    },
+    {
+      "id": "food-012",
+      "cat": "food",
+      "level": "A2",
+      "es": "la merienda",
+      "hu": "uzsonna"
+    },
+    {
+      "id": "food-013",
+      "cat": "food",
+      "level": "A2",
+      "es": "la receta",
+      "hu": "recept"
+    },
+    {
+      "id": "food-014",
+      "cat": "food",
+      "level": "A2",
+      "es": "la pimienta",
+      "hu": "bors"
+    },
+    {
+      "id": "food-015",
+      "cat": "food",
+      "level": "B1",
+      "es": "el marisco",
+      "hu": "tengeri herkentyű"
+    },
+    {
+      "id": "food-016",
+      "cat": "food",
+      "level": "B1",
+      "es": "el caldo",
+      "hu": "alaplé"
+    },
+    {
+      "id": "food-017",
+      "cat": "food",
+      "level": "B2",
+      "es": "el paladar",
+      "hu": "ízlelés"
+    },
+    {
+      "id": "food-018",
+      "cat": "food",
+      "level": "B2",
+      "es": "el aliño",
+      "hu": "öntet"
+    },
+    {
+      "id": "travel-001",
+      "cat": "travel",
+      "level": "A1",
+      "es": "el viaje",
+      "hu": "utazás"
+    },
+    {
+      "id": "travel-002",
+      "cat": "travel",
+      "level": "A1",
+      "es": "el hotel",
+      "hu": "szálloda"
+    },
+    {
+      "id": "travel-003",
+      "cat": "travel",
+      "level": "A1",
+      "es": "el avión",
+      "hu": "repülőgép"
+    },
+    {
+      "id": "travel-004",
+      "cat": "travel",
+      "level": "A1",
+      "es": "el pasaporte",
+      "hu": "útlevél"
+    },
+    {
+      "id": "travel-005",
+      "cat": "travel",
+      "level": "A1",
+      "es": "la maleta",
+      "hu": "bőrönd"
+    },
+    {
+      "id": "travel-006",
+      "cat": "travel",
+      "level": "A1",
+      "es": "la playa",
+      "hu": "strand"
+    },
+    {
+      "id": "travel-007",
+      "cat": "travel",
+      "level": "A1",
+      "es": "el mapa",
+      "hu": "térkép"
+    },
+    {
+      "id": "travel-008",
+      "cat": "travel",
+      "level": "A1",
+      "es": "la estación",
+      "hu": "állomás"
+    },
+    {
+      "id": "travel-009",
+      "cat": "travel",
+      "level": "A2",
+      "es": "el alojamiento",
+      "hu": "szállás"
+    },
+    {
+      "id": "travel-010",
+      "cat": "travel",
+      "level": "A2",
+      "es": "la reserva",
+      "hu": "foglalás"
+    },
+    {
+      "id": "travel-011",
+      "cat": "travel",
+      "level": "A2",
+      "es": "el equipaje",
+      "hu": "poggyász"
+    },
+    {
+      "id": "travel-012",
+      "cat": "travel",
+      "level": "A2",
+      "es": "el vuelo",
+      "hu": "járat"
+    },
+    {
+      "id": "travel-013",
+      "cat": "travel",
+      "level": "B1",
+      "es": "la escala",
+      "hu": "átszállás"
+    },
+    {
+      "id": "travel-014",
+      "cat": "travel",
+      "level": "B1",
+      "es": "el itinerario",
+      "hu": "útiterv"
+    },
+    {
+      "id": "travel-015",
+      "cat": "travel",
+      "level": "B1",
+      "es": "la aduana",
+      "hu": "vámhivatal"
+    },
+    {
+      "id": "travel-016",
+      "cat": "travel",
+      "level": "B2",
+      "es": "el reembolso",
+      "hu": "visszatérítés"
+    },
+    {
+      "id": "work-001",
+      "cat": "work",
+      "level": "A1",
+      "es": "el trabajo",
+      "hu": "munka"
+    },
+    {
+      "id": "work-002",
+      "cat": "work",
+      "level": "A1",
+      "es": "la oficina",
+      "hu": "iroda"
+    },
+    {
+      "id": "work-003",
+      "cat": "work",
+      "level": "A1",
+      "es": "el jefe",
+      "hu": "főnök"
+    },
+    {
+      "id": "work-004",
+      "cat": "work",
+      "level": "A1",
+      "es": "la reunión",
+      "hu": "értekezlet"
+    },
+    {
+      "id": "work-005",
+      "cat": "work",
+      "level": "A1",
+      "es": "el médico",
+      "hu": "orvos"
+    },
+    {
+      "id": "work-006",
+      "cat": "work",
+      "level": "A1",
+      "es": "el profesor",
+      "hu": "tanár"
+    },
+    {
+      "id": "work-007",
+      "cat": "work",
+      "level": "A1",
+      "es": "el sueldo",
+      "hu": "fizetés"
+    },
+    {
+      "id": "work-008",
+      "cat": "work",
+      "level": "A2",
+      "es": "el contrato",
+      "hu": "szerződés"
+    },
+    {
+      "id": "work-009",
+      "cat": "work",
+      "level": "A2",
+      "es": "la entrevista",
+      "hu": "interjú"
+    },
+    {
+      "id": "work-010",
+      "cat": "work",
+      "level": "A2",
+      "es": "el horario",
+      "hu": "munkaidő-beosztás"
+    },
+    {
+      "id": "work-011",
+      "cat": "work",
+      "level": "B1",
+      "es": "el plazo",
+      "hu": "határidő"
+    },
+    {
+      "id": "work-012",
+      "cat": "work",
+      "level": "B1",
+      "es": "el presupuesto",
+      "hu": "költségvetés"
+    },
+    {
+      "id": "work-013",
+      "cat": "work",
+      "level": "B1",
+      "es": "el equipo",
+      "hu": "csapat"
+    },
+    {
+      "id": "work-014",
+      "cat": "work",
+      "level": "B2",
+      "es": "el rendimiento",
+      "hu": "teljesítmény"
+    },
+    {
+      "id": "work-015",
+      "cat": "work",
+      "level": "B2",
+      "es": "la negociación",
+      "hu": "tárgyalás"
+    },
+    {
+      "id": "work-016",
+      "cat": "work",
+      "level": "C1",
+      "es": "la rendición de cuentas",
+      "hu": "elszámoltathatóság"
+    },
+    {
+      "id": "home-001",
+      "cat": "home",
+      "level": "A1",
+      "es": "la casa",
+      "hu": "ház"
+    },
+    {
+      "id": "home-002",
+      "cat": "home",
+      "level": "A1",
+      "es": "la cocina",
+      "hu": "konyha"
+    },
+    {
+      "id": "home-003",
+      "cat": "home",
+      "level": "A1",
+      "es": "el baño",
+      "hu": "fürdőszoba"
+    },
+    {
+      "id": "home-004",
+      "cat": "home",
+      "level": "A1",
+      "es": "la cama",
+      "hu": "ágy"
+    },
+    {
+      "id": "home-005",
+      "cat": "home",
+      "level": "A1",
+      "es": "la mesa",
+      "hu": "asztal"
+    },
+    {
+      "id": "home-006",
+      "cat": "home",
+      "level": "A1",
+      "es": "la silla",
+      "hu": "szék"
+    },
+    {
+      "id": "home-007",
+      "cat": "home",
+      "level": "A1",
+      "es": "la puerta",
+      "hu": "ajtó"
+    },
+    {
+      "id": "home-008",
+      "cat": "home",
+      "level": "A1",
+      "es": "la ventana",
+      "hu": "ablak"
+    },
+    {
+      "id": "home-009",
+      "cat": "home",
+      "level": "A1",
+      "es": "el jardín",
+      "hu": "kert"
+    },
+    {
+      "id": "home-010",
+      "cat": "home",
+      "level": "A2",
+      "es": "el alquiler",
+      "hu": "lakbér"
+    },
+    {
+      "id": "home-011",
+      "cat": "home",
+      "level": "A2",
+      "es": "el armario",
+      "hu": "szekrény"
+    },
+    {
+      "id": "home-012",
+      "cat": "home",
+      "level": "A2",
+      "es": "la nevera",
+      "hu": "hűtőszekrény"
+    },
+    {
+      "id": "home-013",
+      "cat": "home",
+      "level": "B1",
+      "es": "la mudanza",
+      "hu": "költözés"
+    },
+    {
+      "id": "home-014",
+      "cat": "home",
+      "level": "B1",
+      "es": "el electrodoméstico",
+      "hu": "háztartási gép"
+    },
+    {
+      "id": "home-015",
+      "cat": "home",
+      "level": "B2",
+      "es": "la hipoteca",
+      "hu": "jelzáloghitel"
+    },
+    {
+      "id": "hobbies-001",
+      "cat": "hobbies",
+      "level": "A1",
+      "es": "la música",
+      "hu": "zene"
+    },
+    {
+      "id": "hobbies-002",
+      "cat": "hobbies",
+      "level": "A1",
+      "es": "el baile",
+      "hu": "tánc"
+    },
+    {
+      "id": "hobbies-003",
+      "cat": "hobbies",
+      "level": "A1",
+      "es": "el libro",
+      "hu": "könyv"
+    },
+    {
+      "id": "hobbies-004",
+      "cat": "hobbies",
+      "level": "A1",
+      "es": "el fútbol",
+      "hu": "labdarúgás"
+    },
+    {
+      "id": "hobbies-005",
+      "cat": "hobbies",
+      "level": "A1",
+      "es": "el tenis",
+      "hu": "tenisz"
+    },
+    {
+      "id": "hobbies-006",
+      "cat": "hobbies",
+      "level": "A1",
+      "es": "la película",
+      "hu": "film"
+    },
+    {
+      "id": "hobbies-007",
+      "cat": "hobbies",
+      "level": "A1",
+      "es": "la natación",
+      "hu": "úszás"
+    },
+    {
+      "id": "hobbies-008",
+      "cat": "hobbies",
+      "level": "A1",
+      "es": "el ajedrez",
+      "hu": "sakk"
+    },
+    {
+      "id": "hobbies-009",
+      "cat": "hobbies",
+      "level": "A2",
+      "es": "el senderismo",
+      "hu": "túrázás"
+    },
+    {
+      "id": "hobbies-010",
+      "cat": "hobbies",
+      "level": "A2",
+      "es": "la fotografía",
+      "hu": "fényképezés"
+    },
+    {
+      "id": "hobbies-011",
+      "cat": "hobbies",
+      "level": "A2",
+      "es": "el tenis de mesa",
+      "hu": "asztalitenisz"
+    },
+    {
+      "id": "hobbies-012",
+      "cat": "hobbies",
+      "level": "B1",
+      "es": "el pasatiempo",
+      "hu": "időtöltés"
+    },
+    {
+      "id": "hobbies-013",
+      "cat": "hobbies",
+      "level": "B1",
+      "es": "la afición",
+      "hu": "hobbi"
+    },
+    {
+      "id": "hobbies-014",
+      "cat": "hobbies",
+      "level": "B1",
+      "es": "el entrenamiento",
+      "hu": "edzés"
+    },
+    {
+      "id": "hobbies-015",
+      "cat": "hobbies",
+      "level": "B2",
+      "es": "la resistencia",
+      "hu": "állóképesség"
+    },
+    {
+      "id": "shopping-001",
+      "cat": "shopping",
+      "level": "A1",
+      "es": "el dinero",
+      "hu": "pénz"
+    },
+    {
+      "id": "shopping-002",
+      "cat": "shopping",
+      "level": "A1",
+      "es": "el precio",
+      "hu": "ár"
+    },
+    {
+      "id": "shopping-003",
+      "cat": "shopping",
+      "level": "A1",
+      "es": "la tienda",
+      "hu": "üzlet"
+    },
+    {
+      "id": "shopping-004",
+      "cat": "shopping",
+      "level": "A1",
+      "es": "la tarjeta",
+      "hu": "kártya"
+    },
+    {
+      "id": "shopping-005",
+      "cat": "shopping",
+      "level": "A1",
+      "es": "el euro",
+      "hu": "euró"
+    },
+    {
+      "id": "shopping-006",
+      "cat": "shopping",
+      "level": "A1",
+      "es": "barato",
+      "hu": "olcsó"
+    },
+    {
+      "id": "shopping-007",
+      "cat": "shopping",
+      "level": "A1",
+      "es": "caro",
+      "hu": "drága"
+    },
+    {
+      "id": "shopping-008",
+      "cat": "shopping",
+      "level": "A2",
+      "es": "el descuento",
+      "hu": "kedvezmény"
+    },
+    {
+      "id": "shopping-009",
+      "cat": "shopping",
+      "level": "A2",
+      "es": "la factura",
+      "hu": "számla"
+    },
+    {
+      "id": "shopping-010",
+      "cat": "shopping",
+      "level": "A2",
+      "es": "el cambio",
+      "hu": "visszajáró"
+    },
+    {
+      "id": "shopping-011",
+      "cat": "shopping",
+      "level": "A2",
+      "es": "la oferta",
+      "hu": "akció"
+    },
+    {
+      "id": "shopping-012",
+      "cat": "shopping",
+      "level": "B1",
+      "es": "el ahorro",
+      "hu": "megtakarítás"
+    },
+    {
+      "id": "shopping-013",
+      "cat": "shopping",
+      "level": "B1",
+      "es": "el recibo",
+      "hu": "nyugta"
+    },
+    {
+      "id": "shopping-014",
+      "cat": "shopping",
+      "level": "B1",
+      "es": "el gasto",
+      "hu": "kiadás"
+    },
+    {
+      "id": "shopping-015",
+      "cat": "shopping",
+      "level": "B2",
+      "es": "la cuota",
+      "hu": "részlet"
+    },
+    {
+      "id": "shopping-016",
+      "cat": "shopping",
+      "level": "B2",
+      "es": "la devolución",
+      "hu": "visszaküldés"
+    },
+    {
+      "id": "shopping-017",
+      "cat": "shopping",
+      "level": "C1",
+      "es": "el poder adquisitivo",
+      "hu": "vásárlóerő"
+    },
+    {
+      "id": "health-001",
+      "cat": "health",
+      "level": "A1",
+      "es": "la cabeza",
+      "hu": "fej"
+    },
+    {
+      "id": "health-002",
+      "cat": "health",
+      "level": "A1",
+      "es": "la mano",
+      "hu": "kéz"
+    },
+    {
+      "id": "health-003",
+      "cat": "health",
+      "level": "A1",
+      "es": "el pie",
+      "hu": "lábfej"
+    },
+    {
+      "id": "health-004",
+      "cat": "health",
+      "level": "A1",
+      "es": "el ojo",
+      "hu": "szem"
+    },
+    {
+      "id": "health-005",
+      "cat": "health",
+      "level": "A1",
+      "es": "la boca",
+      "hu": "száj"
+    },
+    {
+      "id": "health-006",
+      "cat": "health",
+      "level": "A1",
+      "es": "el dolor",
+      "hu": "fájdalom"
+    },
+    {
+      "id": "health-007",
+      "cat": "health",
+      "level": "A1",
+      "es": "el hospital",
+      "hu": "kórház"
+    },
+    {
+      "id": "health-008",
+      "cat": "health",
+      "level": "A2",
+      "es": "la fiebre",
+      "hu": "láz"
+    },
+    {
+      "id": "health-009",
+      "cat": "health",
+      "level": "A2",
+      "es": "la tos",
+      "hu": "köhögés"
+    },
+    {
+      "id": "health-010",
+      "cat": "health",
+      "level": "A2",
+      "es": "la farmacia",
+      "hu": "gyógyszertár"
+    },
+    {
+      "id": "health-011",
+      "cat": "health",
+      "level": "A2",
+      "es": "la herida",
+      "hu": "seb"
+    },
+    {
+      "id": "health-012",
+      "cat": "health",
+      "level": "B1",
+      "es": "el tratamiento",
+      "hu": "kezelés"
+    },
+    {
+      "id": "health-013",
+      "cat": "health",
+      "level": "B1",
+      "es": "la alergia",
+      "hu": "allergia"
+    },
+    {
+      "id": "health-014",
+      "cat": "health",
+      "level": "B1",
+      "es": "el mareo",
+      "hu": "szédülés"
+    },
+    {
+      "id": "health-015",
+      "cat": "health",
+      "level": "B2",
+      "es": "la inflamación",
+      "hu": "gyulladás"
+    },
+    {
+      "id": "health-016",
+      "cat": "health",
+      "level": "B2",
+      "es": "la recuperación",
+      "hu": "felépülés"
+    },
+    {
+      "id": "clothing-001",
+      "cat": "clothing",
+      "level": "A1",
+      "es": "la camisa",
+      "hu": "ing"
+    },
+    {
+      "id": "clothing-002",
+      "cat": "clothing",
+      "level": "A1",
+      "es": "el pantalón",
+      "hu": "nadrág"
+    },
+    {
+      "id": "clothing-003",
+      "cat": "clothing",
+      "level": "A1",
+      "es": "el vestido",
+      "hu": "ruha"
+    },
+    {
+      "id": "clothing-004",
+      "cat": "clothing",
+      "level": "A1",
+      "es": "el zapato",
+      "hu": "cipő"
+    },
+    {
+      "id": "clothing-005",
+      "cat": "clothing",
+      "level": "A1",
+      "es": "el abrigo",
+      "hu": "kabát"
+    },
+    {
+      "id": "clothing-006",
+      "cat": "clothing",
+      "level": "A1",
+      "es": "la falda",
+      "hu": "szoknya"
+    },
+    {
+      "id": "clothing-007",
+      "cat": "clothing",
+      "level": "A1",
+      "es": "el sombrero",
+      "hu": "kalap"
+    },
+    {
+      "id": "clothing-008",
+      "cat": "clothing",
+      "level": "A2",
+      "es": "la talla",
+      "hu": "méret"
+    },
+    {
+      "id": "clothing-009",
+      "cat": "clothing",
+      "level": "A2",
+      "es": "el cinturón",
+      "hu": "öv"
+    },
+    {
+      "id": "clothing-010",
+      "cat": "clothing",
+      "level": "A2",
+      "es": "la bufanda",
+      "hu": "sál"
+    },
+    {
+      "id": "clothing-011",
+      "cat": "clothing",
+      "level": "A2",
+      "es": "el traje",
+      "hu": "öltöny"
+    },
+    {
+      "id": "clothing-012",
+      "cat": "clothing",
+      "level": "B1",
+      "es": "el tejido",
+      "hu": "szövet"
+    },
+    {
+      "id": "clothing-013",
+      "cat": "clothing",
+      "level": "B1",
+      "es": "la cremallera",
+      "hu": "cipzár"
+    },
+    {
+      "id": "clothing-014",
+      "cat": "clothing",
+      "level": "B2",
+      "es": "el dobladillo",
+      "hu": "ruhaszegély"
+    },
+    {
+      "id": "nature-001",
+      "cat": "nature",
+      "level": "A1",
+      "es": "el sol",
+      "hu": "nap"
+    },
+    {
+      "id": "nature-002",
+      "cat": "nature",
+      "level": "A1",
+      "es": "la lluvia",
+      "hu": "eső"
+    },
+    {
+      "id": "nature-003",
+      "cat": "nature",
+      "level": "A1",
+      "es": "la nieve",
+      "hu": "hó"
+    },
+    {
+      "id": "nature-004",
+      "cat": "nature",
+      "level": "A1",
+      "es": "el viento",
+      "hu": "szél"
+    },
+    {
+      "id": "nature-005",
+      "cat": "nature",
+      "level": "A1",
+      "es": "el árbol",
+      "hu": "fa"
+    },
+    {
+      "id": "nature-006",
+      "cat": "nature",
+      "level": "A1",
+      "es": "la flor",
+      "hu": "virág"
+    },
+    {
+      "id": "nature-007",
+      "cat": "nature",
+      "level": "A1",
+      "es": "el río",
+      "hu": "folyó"
+    },
+    {
+      "id": "nature-008",
+      "cat": "nature",
+      "level": "A1",
+      "es": "la montaña",
+      "hu": "hegy"
+    },
+    {
+      "id": "nature-009",
+      "cat": "nature",
+      "level": "A2",
+      "es": "la tormenta",
+      "hu": "vihar"
+    },
+    {
+      "id": "nature-010",
+      "cat": "nature",
+      "level": "A2",
+      "es": "la nube",
+      "hu": "felhő"
+    },
+    {
+      "id": "nature-011",
+      "cat": "nature",
+      "level": "A2",
+      "es": "el bosque",
+      "hu": "erdő"
+    },
+    {
+      "id": "nature-012",
+      "cat": "nature",
+      "level": "B1",
+      "es": "la sequía",
+      "hu": "aszály"
+    },
+    {
+      "id": "nature-013",
+      "cat": "nature",
+      "level": "B1",
+      "es": "la inundación",
+      "hu": "árvíz"
+    },
+    {
+      "id": "nature-014",
+      "cat": "nature",
+      "level": "B1",
+      "es": "la niebla",
+      "hu": "köd"
+    },
+    {
+      "id": "nature-015",
+      "cat": "nature",
+      "level": "B2",
+      "es": "la biodiversidad",
+      "hu": "biológiai sokféleség"
+    },
+    {
+      "id": "nature-016",
+      "cat": "nature",
+      "level": "C1",
+      "es": "el deshielo",
+      "hu": "olvadás"
+    },
+    {
+      "id": "city-001",
+      "cat": "city",
+      "level": "A1",
+      "es": "la calle",
+      "hu": "utca"
+    },
+    {
+      "id": "city-002",
+      "cat": "city",
+      "level": "A1",
+      "es": "la plaza",
+      "hu": "tér"
+    },
+    {
+      "id": "city-003",
+      "cat": "city",
+      "level": "A1",
+      "es": "el autobús",
+      "hu": "busz"
+    },
+    {
+      "id": "city-004",
+      "cat": "city",
+      "level": "A1",
+      "es": "el tren",
+      "hu": "vonat"
+    },
+    {
+      "id": "city-005",
+      "cat": "city",
+      "level": "A1",
+      "es": "el metro",
+      "hu": "metró"
+    },
+    {
+      "id": "city-006",
+      "cat": "city",
+      "level": "A1",
+      "es": "el coche",
+      "hu": "autó"
+    },
+    {
+      "id": "city-007",
+      "cat": "city",
+      "level": "A1",
+      "es": "el puente",
+      "hu": "híd"
+    },
+    {
+      "id": "city-008",
+      "cat": "city",
+      "level": "A2",
+      "es": "el semáforo",
+      "hu": "jelzőlámpa"
+    },
+    {
+      "id": "city-009",
+      "cat": "city",
+      "level": "A2",
+      "es": "la acera",
+      "hu": "járda"
+    },
+    {
+      "id": "city-010",
+      "cat": "city",
+      "level": "A2",
+      "es": "la parada",
+      "hu": "megálló"
+    },
+    {
+      "id": "city-011",
+      "cat": "city",
+      "level": "B1",
+      "es": "el atasco",
+      "hu": "forgalmi dugó"
+    },
+    {
+      "id": "city-012",
+      "cat": "city",
+      "level": "B1",
+      "es": "el cruce",
+      "hu": "kereszteződés"
+    },
+    {
+      "id": "city-013",
+      "cat": "city",
+      "level": "B1",
+      "es": "el carril",
+      "hu": "sáv"
+    },
+    {
+      "id": "city-014",
+      "cat": "city",
+      "level": "B2",
+      "es": "el desvío",
+      "hu": "terelőút"
+    },
+    {
+      "id": "city-015",
+      "cat": "city",
+      "level": "B2",
+      "es": "la movilidad",
+      "hu": "közlekedési mobilitás"
+    },
+    {
+      "id": "education-001",
+      "cat": "education",
+      "level": "A1",
+      "es": "la escuela",
+      "hu": "iskola"
+    },
+    {
+      "id": "education-002",
+      "cat": "education",
+      "level": "A1",
+      "es": "la universidad",
+      "hu": "egyetem"
+    },
+    {
+      "id": "education-003",
+      "cat": "education",
+      "level": "A1",
+      "es": "el estudiante",
+      "hu": "hallgató"
+    },
+    {
+      "id": "education-004",
+      "cat": "education",
+      "level": "A1",
+      "es": "la clase",
+      "hu": "óra"
+    },
+    {
+      "id": "education-005",
+      "cat": "education",
+      "level": "A1",
+      "es": "el cuaderno",
+      "hu": "füzet"
+    },
+    {
+      "id": "education-006",
+      "cat": "education",
+      "level": "A1",
+      "es": "el examen",
+      "hu": "vizsga"
+    },
+    {
+      "id": "education-007",
+      "cat": "education",
+      "level": "A2",
+      "es": "la asignatura",
+      "hu": "tantárgy"
+    },
+    {
+      "id": "education-008",
+      "cat": "education",
+      "level": "A2",
+      "es": "la beca",
+      "hu": "ösztöndíj"
+    },
+    {
+      "id": "education-009",
+      "cat": "education",
+      "level": "A2",
+      "es": "la nota",
+      "hu": "érdemjegy"
+    },
+    {
+      "id": "education-010",
+      "cat": "education",
+      "level": "A2",
+      "es": "la matrícula",
+      "hu": "beiratkozás"
+    },
+    {
+      "id": "education-011",
+      "cat": "education",
+      "level": "B1",
+      "es": "el aprendizaje",
+      "hu": "tanulás"
+    },
+    {
+      "id": "education-012",
+      "cat": "education",
+      "level": "B1",
+      "es": "la titulación",
+      "hu": "végzettség"
+    },
+    {
+      "id": "education-013",
+      "cat": "education",
+      "level": "B2",
+      "es": "el plan de estudios",
+      "hu": "mintatanterv"
+    },
+    {
+      "id": "education-014",
+      "cat": "education",
+      "level": "C1",
+      "es": "la convalidación",
+      "hu": "kreditelismerés"
+    },
+    {
+      "id": "emotions-001",
+      "cat": "emotions",
+      "level": "A1",
+      "es": "feliz",
+      "hu": "boldog"
+    },
+    {
+      "id": "emotions-002",
+      "cat": "emotions",
+      "level": "A1",
+      "es": "triste",
+      "hu": "szomorú"
+    },
+    {
+      "id": "emotions-003",
+      "cat": "emotions",
+      "level": "A1",
+      "es": "cansado",
+      "hu": "fáradt"
+    },
+    {
+      "id": "emotions-004",
+      "cat": "emotions",
+      "level": "A1",
+      "es": "el miedo",
+      "hu": "félelem"
+    },
+    {
+      "id": "emotions-005",
+      "cat": "emotions",
+      "level": "A1",
+      "es": "el amor",
+      "hu": "szeretet"
+    },
+    {
+      "id": "emotions-006",
+      "cat": "emotions",
+      "level": "A2",
+      "es": "la alegría",
+      "hu": "öröm"
+    },
+    {
+      "id": "emotions-007",
+      "cat": "emotions",
+      "level": "A2",
+      "es": "la tristeza",
+      "hu": "szomorúság"
+    },
+    {
+      "id": "emotions-008",
+      "cat": "emotions",
+      "level": "A2",
+      "es": "la vergüenza",
+      "hu": "szégyen"
+    },
+    {
+      "id": "emotions-009",
+      "cat": "emotions",
+      "level": "A2",
+      "es": "el orgullo",
+      "hu": "büszkeség"
+    },
+    {
+      "id": "emotions-010",
+      "cat": "emotions",
+      "level": "B1",
+      "es": "la confianza",
+      "hu": "bizalom"
+    },
+    {
+      "id": "emotions-011",
+      "cat": "emotions",
+      "level": "B1",
+      "es": "la decepción",
+      "hu": "csalódás"
+    },
+    {
+      "id": "emotions-012",
+      "cat": "emotions",
+      "level": "B1",
+      "es": "la envidia",
+      "hu": "irigység"
+    },
+    {
+      "id": "emotions-013",
+      "cat": "emotions",
+      "level": "B2",
+      "es": "el alivio",
+      "hu": "megkönnyebbülés"
+    },
+    {
+      "id": "emotions-014",
+      "cat": "emotions",
+      "level": "B2",
+      "es": "la añoranza",
+      "hu": "vágyódás"
+    },
+    {
+      "id": "emotions-015",
+      "cat": "emotions",
+      "level": "C1",
+      "es": "el desasosiego",
+      "hu": "nyugtalanság"
+    },
+    {
+      "id": "technology-001",
+      "cat": "technology",
+      "level": "A1",
+      "es": "el teléfono",
+      "hu": "telefon"
+    },
+    {
+      "id": "technology-002",
+      "cat": "technology",
+      "level": "A1",
+      "es": "el ordenador",
+      "hu": "számítógép"
+    },
+    {
+      "id": "technology-003",
+      "cat": "technology",
+      "level": "A1",
+      "es": "la pantalla",
+      "hu": "képernyő"
+    },
+    {
+      "id": "technology-004",
+      "cat": "technology",
+      "level": "A1",
+      "es": "el mensaje",
+      "hu": "üzenet"
+    },
+    {
+      "id": "technology-005",
+      "cat": "technology",
+      "level": "A1",
+      "es": "la foto",
+      "hu": "fénykép"
+    },
+    {
+      "id": "technology-006",
+      "cat": "technology",
+      "level": "A2",
+      "es": "la contraseña",
+      "hu": "jelszó"
+    },
+    {
+      "id": "technology-007",
+      "cat": "technology",
+      "level": "A2",
+      "es": "el archivo",
+      "hu": "fájl"
+    },
+    {
+      "id": "technology-008",
+      "cat": "technology",
+      "level": "A2",
+      "es": "la aplicación",
+      "hu": "alkalmazás"
+    },
+    {
+      "id": "technology-009",
+      "cat": "technology",
+      "level": "A2",
+      "es": "el teclado",
+      "hu": "billentyűzet"
+    },
+    {
+      "id": "technology-010",
+      "cat": "technology",
+      "level": "B1",
+      "es": "la red",
+      "hu": "hálózat"
+    },
+    {
+      "id": "technology-011",
+      "cat": "technology",
+      "level": "B1",
+      "es": "la copia de seguridad",
+      "hu": "biztonsági mentés"
+    },
+    {
+      "id": "technology-012",
+      "cat": "technology",
+      "level": "B1",
+      "es": "la actualización",
+      "hu": "frissítés"
+    },
+    {
+      "id": "technology-013",
+      "cat": "technology",
+      "level": "B2",
+      "es": "el cifrado",
+      "hu": "titkosítás"
+    },
+    {
+      "id": "technology-014",
+      "cat": "technology",
+      "level": "B2",
+      "es": "la vulnerabilidad",
+      "hu": "sérülékenység"
+    },
+    {
+      "id": "technology-015",
+      "cat": "technology",
+      "level": "C1",
+      "es": "la interoperabilidad",
+      "hu": "együttműködési képesség"
+    },
+    {
+      "id": "routine-001",
+      "cat": "routine",
+      "level": "A1",
+      "es": "levantarse",
+      "hu": "felkelni"
+    },
+    {
+      "id": "routine-002",
+      "cat": "routine",
+      "level": "A1",
+      "es": "desayunar",
+      "hu": "reggelizni"
+    },
+    {
+      "id": "routine-003",
+      "cat": "routine",
+      "level": "A1",
+      "es": "comer",
+      "hu": "enni"
+    },
+    {
+      "id": "routine-004",
+      "cat": "routine",
+      "level": "A1",
+      "es": "dormir",
+      "hu": "aludni"
+    },
+    {
+      "id": "routine-005",
+      "cat": "routine",
+      "level": "A1",
+      "es": "trabajar",
+      "hu": "dolgozni"
+    },
+    {
+      "id": "routine-006",
+      "cat": "routine",
+      "level": "A1",
+      "es": "estudiar",
+      "hu": "tanulni"
+    },
+    {
+      "id": "routine-007",
+      "cat": "routine",
+      "level": "A2",
+      "es": "despertarse",
+      "hu": "felébredni"
+    },
+    {
+      "id": "routine-008",
+      "cat": "routine",
+      "level": "A2",
+      "es": "ducharse",
+      "hu": "zuhanyozni"
+    },
+    {
+      "id": "routine-009",
+      "cat": "routine",
+      "level": "A2",
+      "es": "acostarse",
+      "hu": "lefeküdni"
+    },
+    {
+      "id": "routine-010",
+      "cat": "routine",
+      "level": "A2",
+      "es": "vestirse",
+      "hu": "felöltözni"
+    },
+    {
+      "id": "routine-011",
+      "cat": "routine",
+      "level": "B1",
+      "es": "hacer recados",
+      "hu": "ügyeket intézni"
+    },
+    {
+      "id": "routine-012",
+      "cat": "routine",
+      "level": "B1",
+      "es": "aprovechar el tiempo",
+      "hu": "kihasználni az időt"
+    },
+    {
+      "id": "routine-013",
+      "cat": "routine",
+      "level": "B2",
+      "es": "compaginar",
+      "hu": "összeegyeztetni"
+    },
+    {
+      "id": "verbs-001",
+      "cat": "verbs",
+      "level": "A1",
+      "es": "ser",
+      "hu": "lenni (azonosság)"
+    },
+    {
+      "id": "verbs-002",
+      "cat": "verbs",
+      "level": "A1",
+      "es": "estar",
+      "hu": "lenni (állapot)"
+    },
+    {
+      "id": "verbs-003",
+      "cat": "verbs",
+      "level": "A1",
+      "es": "tener",
+      "hu": "birtokolni"
+    },
+    {
+      "id": "verbs-004",
+      "cat": "verbs",
+      "level": "A1",
+      "es": "hacer",
+      "hu": "csinálni"
+    },
+    {
+      "id": "verbs-005",
+      "cat": "verbs",
+      "level": "A1",
+      "es": "ir",
+      "hu": "menni"
+    },
+    {
+      "id": "verbs-006",
+      "cat": "verbs",
+      "level": "A1",
+      "es": "venir",
+      "hu": "jönni"
+    },
+    {
+      "id": "verbs-007",
+      "cat": "verbs",
+      "level": "A1",
+      "es": "hablar",
+      "hu": "beszélni"
+    },
+    {
+      "id": "verbs-008",
+      "cat": "verbs",
+      "level": "A1",
+      "es": "leer",
+      "hu": "olvasni"
+    },
+    {
+      "id": "verbs-009",
+      "cat": "verbs",
+      "level": "A1",
+      "es": "escribir",
+      "hu": "írni"
+    },
+    {
+      "id": "verbs-010",
+      "cat": "verbs",
+      "level": "A1",
+      "es": "querer",
+      "hu": "akarni"
+    },
+    {
+      "id": "verbs-011",
+      "cat": "verbs",
+      "level": "A1",
+      "es": "poder",
+      "hu": "tudni (képesnek lenni)"
+    },
+    {
+      "id": "verbs-012",
+      "cat": "verbs",
+      "level": "A1",
+      "es": "saber",
+      "hu": "tudni (ismeretet)"
+    },
+    {
+      "id": "verbs-013",
+      "cat": "verbs",
+      "level": "A2",
+      "es": "conseguir",
+      "hu": "elérni"
+    },
+    {
+      "id": "verbs-014",
+      "cat": "verbs",
+      "level": "A2",
+      "es": "elegir",
+      "hu": "választani"
+    },
+    {
+      "id": "verbs-015",
+      "cat": "verbs",
+      "level": "A2",
+      "es": "recordar",
+      "hu": "emlékezni"
+    },
+    {
+      "id": "verbs-016",
+      "cat": "verbs",
+      "level": "A2",
+      "es": "olvidar",
+      "hu": "elfelejteni"
+    },
+    {
+      "id": "verbs-017",
+      "cat": "verbs",
+      "level": "B1",
+      "es": "lograr",
+      "hu": "sikeresen elérni"
+    },
+    {
+      "id": "verbs-018",
+      "cat": "verbs",
+      "level": "B1",
+      "es": "proponer",
+      "hu": "javasolni"
+    },
+    {
+      "id": "verbs-019",
+      "cat": "verbs",
+      "level": "B1",
+      "es": "evitar",
+      "hu": "elkerülni"
+    },
+    {
+      "id": "verbs-020",
+      "cat": "verbs",
+      "level": "B2",
+      "es": "plantear",
+      "hu": "felvetni"
+    },
+    {
+      "id": "verbs-021",
+      "cat": "verbs",
+      "level": "B2",
+      "es": "implicar",
+      "hu": "magában foglalni"
+    },
+    {
+      "id": "verbs-022",
+      "cat": "verbs",
+      "level": "C1",
+      "es": "prescindir de",
+      "hu": "lemondani valamiről"
+    },
+    {
+      "id": "verbs-023",
+      "cat": "verbs",
+      "level": "C1",
+      "es": "reivindicar",
+      "hu": "követelni"
+    },
+    {
+      "id": "verbs-024",
+      "cat": "verbs",
+      "level": "C2",
+      "es": "soslayar",
+      "hu": "megkerülni"
+    },
+    {
+      "id": "verbs-025",
+      "cat": "verbs",
+      "level": "C2",
+      "es": "dilucidar",
+      "hu": "tisztázni"
+    },
+    {
+      "id": "adjectives-001",
+      "cat": "adjectives",
+      "level": "A1",
+      "es": "grande",
+      "hu": "nagy"
+    },
+    {
+      "id": "adjectives-002",
+      "cat": "adjectives",
+      "level": "A1",
+      "es": "pequeño",
+      "hu": "kicsi"
+    },
+    {
+      "id": "adjectives-003",
+      "cat": "adjectives",
+      "level": "A1",
+      "es": "bueno",
+      "hu": "jó"
+    },
+    {
+      "id": "adjectives-004",
+      "cat": "adjectives",
+      "level": "A1",
+      "es": "malo",
+      "hu": "rossz"
+    },
+    {
+      "id": "adjectives-005",
+      "cat": "adjectives",
+      "level": "A1",
+      "es": "nuevo",
+      "hu": "új"
+    },
+    {
+      "id": "adjectives-006",
+      "cat": "adjectives",
+      "level": "A1",
+      "es": "viejo",
+      "hu": "öreg"
+    },
+    {
+      "id": "adjectives-007",
+      "cat": "adjectives",
+      "level": "A1",
+      "es": "rápido",
+      "hu": "gyors"
+    },
+    {
+      "id": "adjectives-008",
+      "cat": "adjectives",
+      "level": "A1",
+      "es": "lento",
+      "hu": "lassú"
+    },
+    {
+      "id": "adjectives-009",
+      "cat": "adjectives",
+      "level": "A2",
+      "es": "amable",
+      "hu": "kedves"
+    },
+    {
+      "id": "adjectives-010",
+      "cat": "adjectives",
+      "level": "A2",
+      "es": "útil",
+      "hu": "hasznos"
+    },
+    {
+      "id": "adjectives-011",
+      "cat": "adjectives",
+      "level": "A2",
+      "es": "ruidoso",
+      "hu": "zajos"
+    },
+    {
+      "id": "adjectives-012",
+      "cat": "adjectives",
+      "level": "A2",
+      "es": "tranquilo",
+      "hu": "nyugodt"
+    },
+    {
+      "id": "adjectives-013",
+      "cat": "adjectives",
+      "level": "B1",
+      "es": "fiable",
+      "hu": "megbízható"
+    },
+    {
+      "id": "adjectives-014",
+      "cat": "adjectives",
+      "level": "B1",
+      "es": "agotador",
+      "hu": "kimerítő"
+    },
+    {
+      "id": "adjectives-015",
+      "cat": "adjectives",
+      "level": "B1",
+      "es": "ajeno",
+      "hu": "idegen"
+    },
+    {
+      "id": "adjectives-016",
+      "cat": "adjectives",
+      "level": "B2",
+      "es": "imprescindible",
+      "hu": "nélkülözhetetlen"
+    },
+    {
+      "id": "adjectives-017",
+      "cat": "adjectives",
+      "level": "B2",
+      "es": "ambiguo",
+      "hu": "kétértelmű"
+    },
+    {
+      "id": "adjectives-018",
+      "cat": "adjectives",
+      "level": "C1",
+      "es": "escueto",
+      "hu": "szűkszavú"
+    },
+    {
+      "id": "adjectives-019",
+      "cat": "adjectives",
+      "level": "C1",
+      "es": "inherente",
+      "hu": "velejáró"
+    },
+    {
+      "id": "adjectives-020",
+      "cat": "adjectives",
+      "level": "C2",
+      "es": "inefable",
+      "hu": "kimondhatatlan"
+    },
+    {
+      "id": "adjectives-021",
+      "cat": "adjectives",
+      "level": "C2",
+      "es": "inicuo",
+      "hu": "méltánytalan"
+    },
+    {
+      "id": "conjunctions-001",
+      "cat": "conjunctions",
+      "level": "A1",
+      "es": "y",
+      "hu": "és"
+    },
+    {
+      "id": "conjunctions-002",
+      "cat": "conjunctions",
+      "level": "A1",
+      "es": "o",
+      "hu": "vagy"
+    },
+    {
+      "id": "conjunctions-003",
+      "cat": "conjunctions",
+      "level": "A1",
+      "es": "pero",
+      "hu": "de"
+    },
+    {
+      "id": "conjunctions-004",
+      "cat": "conjunctions",
+      "level": "A1",
+      "es": "porque",
+      "hu": "mert"
+    },
+    {
+      "id": "conjunctions-005",
+      "cat": "conjunctions",
+      "level": "A2",
+      "es": "aunque",
+      "hu": "bár"
+    },
+    {
+      "id": "conjunctions-006",
+      "cat": "conjunctions",
+      "level": "A2",
+      "es": "por eso",
+      "hu": "ezért"
+    },
+    {
+      "id": "conjunctions-007",
+      "cat": "conjunctions",
+      "level": "A2",
+      "es": "si",
+      "hu": "ha"
+    },
+    {
+      "id": "conjunctions-008",
+      "cat": "conjunctions",
+      "level": "A2",
+      "es": "mientras",
+      "hu": "miközben"
+    },
+    {
+      "id": "conjunctions-009",
+      "cat": "conjunctions",
+      "level": "B1",
+      "es": "a pesar de que",
+      "hu": "annak ellenére, hogy"
+    },
+    {
+      "id": "conjunctions-010",
+      "cat": "conjunctions",
+      "level": "B1",
+      "es": "puesto que",
+      "hu": "mivel"
+    },
+    {
+      "id": "conjunctions-011",
+      "cat": "conjunctions",
+      "level": "B1",
+      "es": "sin embargo",
+      "hu": "azonban"
+    },
+    {
+      "id": "conjunctions-012",
+      "cat": "conjunctions",
+      "level": "B2",
+      "es": "a menos que",
+      "hu": "hacsak nem"
+    },
+    {
+      "id": "conjunctions-013",
+      "cat": "conjunctions",
+      "level": "B2",
+      "es": "no obstante",
+      "hu": "mindazonáltal"
+    },
+    {
+      "id": "conjunctions-014",
+      "cat": "conjunctions",
+      "level": "B2",
+      "es": "siempre y cuando",
+      "hu": "feltéve, hogy"
+    },
+    {
+      "id": "conjunctions-015",
+      "cat": "conjunctions",
+      "level": "C1",
+      "es": "de ahí que",
+      "hu": "ebből következik, hogy"
+    },
+    {
+      "id": "conjunctions-016",
+      "cat": "conjunctions",
+      "level": "C1",
+      "es": "por mucho que",
+      "hu": "bármennyire is"
+    },
+    {
+      "id": "conjunctions-017",
+      "cat": "conjunctions",
+      "level": "C2",
+      "es": "habida cuenta de que",
+      "hu": "figyelembe véve, hogy"
+    },
+    {
+      "id": "conjunctions-018",
+      "cat": "conjunctions",
+      "level": "C2",
+      "es": "si bien",
+      "hu": "jóllehet"
+    },
+    {
+      "id": "questions-001",
+      "cat": "questions",
+      "level": "A1",
+      "es": "qué",
+      "hu": "mi"
+    },
+    {
+      "id": "questions-002",
+      "cat": "questions",
+      "level": "A1",
+      "es": "quién",
+      "hu": "ki"
+    },
+    {
+      "id": "questions-003",
+      "cat": "questions",
+      "level": "A1",
+      "es": "dónde",
+      "hu": "hol"
+    },
+    {
+      "id": "questions-004",
+      "cat": "questions",
+      "level": "A1",
+      "es": "cuándo",
+      "hu": "mikor"
+    },
+    {
+      "id": "questions-005",
+      "cat": "questions",
+      "level": "A1",
+      "es": "cómo",
+      "hu": "hogyan"
+    },
+    {
+      "id": "questions-006",
+      "cat": "questions",
+      "level": "A1",
+      "es": "cuánto",
+      "hu": "mennyi"
+    },
+    {
+      "id": "questions-007",
+      "cat": "questions",
+      "level": "A1",
+      "es": "cuál",
+      "hu": "melyik"
+    },
+    {
+      "id": "questions-008",
+      "cat": "questions",
+      "level": "A1",
+      "es": "por qué",
+      "hu": "miért"
+    },
+    {
+      "id": "questions-009",
+      "cat": "questions",
+      "level": "A2",
+      "es": "adónde",
+      "hu": "hová"
+    },
+    {
+      "id": "questions-010",
+      "cat": "questions",
+      "level": "A2",
+      "es": "de dónde",
+      "hu": "honnan"
+    },
+    {
+      "id": "questions-011",
+      "cat": "questions",
+      "level": "A2",
+      "es": "para qué",
+      "hu": "mi célból"
+    },
+    {
+      "id": "questions-012",
+      "cat": "questions",
+      "level": "A2",
+      "es": "con quién",
+      "hu": "kivel"
+    },
+    {
+      "id": "questions-013",
+      "cat": "questions",
+      "level": "A2",
+      "es": "desde cuándo",
+      "hu": "mióta"
+    },
+    {
+      "id": "questions-014",
+      "cat": "questions",
+      "level": "A2",
+      "es": "hasta cuándo",
+      "hu": "meddig"
+    },
+    {
+      "id": "questions-015",
+      "cat": "questions",
+      "level": "B1",
+      "es": "a qué hora",
+      "hu": "hány órakor"
+    },
+    {
+      "id": "questions-016",
+      "cat": "questions",
+      "level": "B2",
+      "es": "hasta qué punto",
+      "hu": "milyen mértékig"
+    },
+    {
+      "id": "questions-017",
+      "cat": "questions",
+      "level": "C1",
+      "es": "en qué medida",
+      "hu": "milyen mértékben"
+    },
+    {
+      "id": "questions-018",
+      "cat": "questions",
+      "level": "C2",
+      "es": "a santo de qué",
+      "hu": "milyen alapon"
+    },
+    {
+      "id": "prepositions-001",
+      "cat": "prepositions",
+      "level": "A1",
+      "es": "en",
+      "hu": "-ban/-ben"
+    },
+    {
+      "id": "prepositions-002",
+      "cat": "prepositions",
+      "level": "A1",
+      "es": "con",
+      "hu": "-val/-vel"
+    },
+    {
+      "id": "prepositions-003",
+      "cat": "prepositions",
+      "level": "A1",
+      "es": "sin",
+      "hu": "nélkül"
+    },
+    {
+      "id": "prepositions-004",
+      "cat": "prepositions",
+      "level": "A1",
+      "es": "de",
+      "hu": "-ból/-ből"
+    },
+    {
+      "id": "prepositions-005",
+      "cat": "prepositions",
+      "level": "A1",
+      "es": "a",
+      "hu": "-hoz/-hez/-höz"
+    },
+    {
+      "id": "prepositions-006",
+      "cat": "prepositions",
+      "level": "A2",
+      "es": "desde",
+      "hu": "-tól/-től"
+    },
+    {
+      "id": "prepositions-007",
+      "cat": "prepositions",
+      "level": "A2",
+      "es": "hasta",
+      "hu": "-ig"
+    },
+    {
+      "id": "prepositions-008",
+      "cat": "prepositions",
+      "level": "A2",
+      "es": "entre",
+      "hu": "között"
+    },
+    {
+      "id": "prepositions-009",
+      "cat": "prepositions",
+      "level": "A2",
+      "es": "sobre",
+      "hu": "fölött"
+    },
+    {
+      "id": "prepositions-010",
+      "cat": "prepositions",
+      "level": "A2",
+      "es": "hacia",
+      "hu": "felé"
+    },
+    {
+      "id": "prepositions-011",
+      "cat": "prepositions",
+      "level": "B1",
+      "es": "a través de",
+      "hu": "keresztül"
+    },
+    {
+      "id": "prepositions-012",
+      "cat": "prepositions",
+      "level": "B1",
+      "es": "debajo de",
+      "hu": "alatt"
+    },
+    {
+      "id": "prepositions-013",
+      "cat": "prepositions",
+      "level": "B1",
+      "es": "frente a",
+      "hu": "szemben"
+    },
+    {
+      "id": "prepositions-014",
+      "cat": "prepositions",
+      "level": "B2",
+      "es": "en torno a",
+      "hu": "körül"
+    },
+    {
+      "id": "prepositions-015",
+      "cat": "prepositions",
+      "level": "B2",
+      "es": "con arreglo a",
+      "hu": "értelmében"
+    },
+    {
+      "id": "prepositions-016",
+      "cat": "prepositions",
+      "level": "C1",
+      "es": "en virtud de",
+      "hu": "alapján"
+    },
+    {
+      "id": "prepositions-017",
+      "cat": "prepositions",
+      "level": "C2",
+      "es": "a tenor de",
+      "hu": "értelmében"
+    },
+    {
+      "id": "pronouns-001",
+      "cat": "pronouns",
+      "level": "A1",
+      "es": "yo",
+      "hu": "én"
+    },
+    {
+      "id": "pronouns-002",
+      "cat": "pronouns",
+      "level": "A1",
+      "es": "tú",
+      "hu": "te"
+    },
+    {
+      "id": "pronouns-003",
+      "cat": "pronouns",
+      "level": "A1",
+      "es": "él",
+      "hu": "ő (férfi)"
+    },
+    {
+      "id": "pronouns-004",
+      "cat": "pronouns",
+      "level": "A1",
+      "es": "ella",
+      "hu": "ő (nő)"
+    },
+    {
+      "id": "pronouns-005",
+      "cat": "pronouns",
+      "level": "A1",
+      "es": "nosotros",
+      "hu": "mi"
+    },
+    {
+      "id": "pronouns-006",
+      "cat": "pronouns",
+      "level": "A1",
+      "es": "vosotros",
+      "hu": "ti"
+    },
+    {
+      "id": "pronouns-007",
+      "cat": "pronouns",
+      "level": "A1",
+      "es": "este",
+      "hu": "ez (hímnem)"
+    },
+    {
+      "id": "pronouns-008",
+      "cat": "pronouns",
+      "level": "A1",
+      "es": "mi",
+      "hu": "az én"
+    },
+    {
+      "id": "pronouns-009",
+      "cat": "pronouns",
+      "level": "A2",
+      "es": "alguien",
+      "hu": "valaki"
+    },
+    {
+      "id": "pronouns-010",
+      "cat": "pronouns",
+      "level": "A2",
+      "es": "nadie",
+      "hu": "senki"
+    },
+    {
+      "id": "pronouns-011",
+      "cat": "pronouns",
+      "level": "A2",
+      "es": "algo",
+      "hu": "valami"
+    },
+    {
+      "id": "pronouns-012",
+      "cat": "pronouns",
+      "level": "A2",
+      "es": "nada",
+      "hu": "semmi"
+    },
+    {
+      "id": "pronouns-013",
+      "cat": "pronouns",
+      "level": "A2",
+      "es": "ninguno",
+      "hu": "egyik sem"
+    },
+    {
+      "id": "pronouns-014",
+      "cat": "pronouns",
+      "level": "B1",
+      "es": "cualquiera",
+      "hu": "bárki"
+    },
+    {
+      "id": "pronouns-015",
+      "cat": "pronouns",
+      "level": "B1",
+      "es": "ambos",
+      "hu": "mindkettő"
+    },
+    {
+      "id": "pronouns-016",
+      "cat": "pronouns",
+      "level": "B2",
+      "es": "cuyo",
+      "hu": "akinek a (hímnem)"
+    },
+    {
+      "id": "pronouns-017",
+      "cat": "pronouns",
+      "level": "C1",
+      "es": "quienquiera",
+      "hu": "bárki is"
+    },
+    {
+      "id": "adverbs-001",
+      "cat": "adverbs",
+      "level": "A1",
+      "es": "siempre",
+      "hu": "mindig"
+    },
+    {
+      "id": "adverbs-002",
+      "cat": "adverbs",
+      "level": "A1",
+      "es": "nunca",
+      "hu": "soha"
+    },
+    {
+      "id": "adverbs-003",
+      "cat": "adverbs",
+      "level": "A1",
+      "es": "aquí",
+      "hu": "itt"
+    },
+    {
+      "id": "adverbs-004",
+      "cat": "adverbs",
+      "level": "A1",
+      "es": "allí",
+      "hu": "ott"
+    },
+    {
+      "id": "adverbs-005",
+      "cat": "adverbs",
+      "level": "A1",
+      "es": "ahora",
+      "hu": "most"
+    },
+    {
+      "id": "adverbs-006",
+      "cat": "adverbs",
+      "level": "A1",
+      "es": "bien",
+      "hu": "jól"
+    },
+    {
+      "id": "adverbs-007",
+      "cat": "adverbs",
+      "level": "A1",
+      "es": "mal",
+      "hu": "rosszul"
+    },
+    {
+      "id": "adverbs-008",
+      "cat": "adverbs",
+      "level": "A2",
+      "es": "todavía",
+      "hu": "még"
+    },
+    {
+      "id": "adverbs-009",
+      "cat": "adverbs",
+      "level": "A2",
+      "es": "ya",
+      "hu": "már"
+    },
+    {
+      "id": "adverbs-010",
+      "cat": "adverbs",
+      "level": "A2",
+      "es": "quizá",
+      "hu": "talán"
+    },
+    {
+      "id": "adverbs-011",
+      "cat": "adverbs",
+      "level": "A2",
+      "es": "pronto",
+      "hu": "hamarosan"
+    },
+    {
+      "id": "adverbs-012",
+      "cat": "adverbs",
+      "level": "B1",
+      "es": "apenas",
+      "hu": "alig"
+    },
+    {
+      "id": "adverbs-013",
+      "cat": "adverbs",
+      "level": "B1",
+      "es": "incluso",
+      "hu": "még ... is"
+    },
+    {
+      "id": "adverbs-014",
+      "cat": "adverbs",
+      "level": "B1",
+      "es": "alrededor",
+      "hu": "körülbelül"
+    },
+    {
+      "id": "adverbs-015",
+      "cat": "adverbs",
+      "level": "B2",
+      "es": "en absoluto",
+      "hu": "egyáltalán nem"
+    },
+    {
+      "id": "adverbs-016",
+      "cat": "adverbs",
+      "level": "B2",
+      "es": "paulatinamente",
+      "hu": "fokozatosan"
+    },
+    {
+      "id": "adverbs-017",
+      "cat": "adverbs",
+      "level": "C1",
+      "es": "fehacientemente",
+      "hu": "hitelt érdemlően"
+    },
+    {
+      "id": "adverbs-018",
+      "cat": "adverbs",
+      "level": "C2",
+      "es": "palmariamente",
+      "hu": "nyilvánvalóan"
+    },
+    {
+      "id": "expressions-001",
+      "cat": "expressions",
+      "level": "A1",
+      "es": "Hola",
+      "hu": "Szia"
+    },
+    {
+      "id": "expressions-002",
+      "cat": "expressions",
+      "level": "A1",
+      "es": "Buenos días",
+      "hu": "Jó reggelt"
+    },
+    {
+      "id": "expressions-003",
+      "cat": "expressions",
+      "level": "A1",
+      "es": "Buenas tardes",
+      "hu": "Jó napot"
+    },
+    {
+      "id": "expressions-004",
+      "cat": "expressions",
+      "level": "A1",
+      "es": "Buenas noches",
+      "hu": "Jó estét"
+    },
+    {
+      "id": "expressions-005",
+      "cat": "expressions",
+      "level": "A1",
+      "es": "Hasta luego",
+      "hu": "Viszlát"
+    },
+    {
+      "id": "expressions-006",
+      "cat": "expressions",
+      "level": "A1",
+      "es": "Muchas gracias",
+      "hu": "Nagyon köszönöm"
+    },
+    {
+      "id": "expressions-007",
+      "cat": "expressions",
+      "level": "A1",
+      "es": "Por favor",
+      "hu": "Kérem"
+    },
+    {
+      "id": "expressions-008",
+      "cat": "expressions",
+      "level": "A1",
+      "es": "Lo siento",
+      "hu": "Sajnálom"
+    },
+    {
+      "id": "expressions-009",
+      "cat": "expressions",
+      "level": "A2",
+      "es": "Tengo prisa",
+      "hu": "Sietek"
+    },
+    {
+      "id": "expressions-010",
+      "cat": "expressions",
+      "level": "A2",
+      "es": "No pasa nada",
+      "hu": "Semmi baj"
+    },
+    {
+      "id": "expressions-011",
+      "cat": "expressions",
+      "level": "A2",
+      "es": "¿Qué tal?",
+      "hu": "Hogy vagy?"
+    },
+    {
+      "id": "expressions-012",
+      "cat": "expressions",
+      "level": "A2",
+      "es": "Me da igual",
+      "hu": "Nekem mindegy"
+    },
+    {
+      "id": "expressions-013",
+      "cat": "expressions",
+      "level": "B1",
+      "es": "Vale la pena",
+      "hu": "Megéri"
+    },
+    {
+      "id": "expressions-014",
+      "cat": "expressions",
+      "level": "B1",
+      "es": "No me queda más remedio",
+      "hu": "Nincs más választásom"
+    },
+    {
+      "id": "expressions-015",
+      "cat": "expressions",
+      "level": "B1",
+      "es": "Cuenta conmigo",
+      "hu": "Számíthatsz rám"
+    },
+    {
+      "id": "expressions-016",
+      "cat": "expressions",
+      "level": "B2",
+      "es": "Dar por sentado",
+      "hu": "Magától értetődőnek venni"
+    },
+    {
+      "id": "expressions-017",
+      "cat": "expressions",
+      "level": "B2",
+      "es": "Estar al tanto",
+      "hu": "Képben lenni"
+    },
+    {
+      "id": "expressions-018",
+      "cat": "expressions",
+      "level": "C1",
+      "es": "No tener pelos en la lengua",
+      "hu": "Nem kertelni"
+    },
+    {
+      "id": "expressions-019",
+      "cat": "expressions",
+      "level": "C1",
+      "es": "Ir al grano",
+      "hu": "A lényegre térni"
+    },
+    {
+      "id": "expressions-020",
+      "cat": "expressions",
+      "level": "C2",
+      "es": "Poner en tela de juicio",
+      "hu": "Megkérdőjelezni"
+    },
+    {
+      "id": "expressions-021",
+      "cat": "expressions",
+      "level": "C2",
+      "es": "Hacer caso omiso",
+      "hu": "Figyelmen kívül hagyni"
+    },
+    {
+      "id": "proverbs-001",
+      "cat": "proverbs",
+      "level": "A2",
+      "es": "Más vale tarde que nunca",
+      "hu": "Jobb későn, mint soha"
+    },
+    {
+      "id": "proverbs-002",
+      "cat": "proverbs",
+      "level": "A2",
+      "es": "De tal palo, tal astilla",
+      "hu": "Nem esik messze az alma a fájától"
+    },
+    {
+      "id": "proverbs-003",
+      "cat": "proverbs",
+      "level": "B1",
+      "es": "No hay mal que por bien no venga",
+      "hu": "Minden rosszban van valami jó"
+    },
+    {
+      "id": "proverbs-004",
+      "cat": "proverbs",
+      "level": "B1",
+      "es": "A buen entendedor, pocas palabras",
+      "hu": "Az értőnek kevés szó is elég"
+    },
+    {
+      "id": "proverbs-005",
+      "cat": "proverbs",
+      "level": "B1",
+      "es": "Ojos que no ven, corazón que no siente",
+      "hu": "Amit nem látunk, az nem fáj"
+    },
+    {
+      "id": "proverbs-006",
+      "cat": "proverbs",
+      "level": "B2",
+      "es": "No por mucho madrugar amanece más temprano",
+      "hu": "Nem lehet mindent siettetni"
+    },
+    {
+      "id": "proverbs-007",
+      "cat": "proverbs",
+      "level": "B2",
+      "es": "En boca cerrada no entran moscas",
+      "hu": "Néha jobb hallgatni"
+    },
+    {
+      "id": "proverbs-008",
+      "cat": "proverbs",
+      "level": "B2",
+      "es": "Estar entre la espada y la pared",
+      "hu": "Két tűz között lenni"
+    },
+    {
+      "id": "proverbs-009",
+      "cat": "proverbs",
+      "level": "C1",
+      "es": "Andarse por las ramas",
+      "hu": "Kerülgetni a témát"
+    },
+    {
+      "id": "proverbs-010",
+      "cat": "proverbs",
+      "level": "C1",
+      "es": "Echar leña al fuego",
+      "hu": "Olajat önteni a tűzre"
+    },
+    {
+      "id": "proverbs-011",
+      "cat": "proverbs",
+      "level": "C1",
+      "es": "Hacer de tripas corazón",
+      "hu": "Összeszedni minden bátorságát"
+    },
+    {
+      "id": "proverbs-012",
+      "cat": "proverbs",
+      "level": "C2",
+      "es": "No dar puntada sin hilo",
+      "hu": "Semmit sem tenni számítás nélkül"
+    },
+    {
+      "id": "proverbs-013",
+      "cat": "proverbs",
+      "level": "C2",
+      "es": "Irse por los cerros de Úbeda",
+      "hu": "Eltérni a tárgytól"
+    },
+    {
+      "id": "proverbs-014",
+      "cat": "proverbs",
+      "level": "C2",
+      "es": "Dar gato por liebre",
+      "hu": "Rászedni valakit"
+    },
+    {
+      "id": "sent-A1-declarative-1",
+      "cat": "sentences",
+      "level": "A1",
+      "type": "declarative",
+      "es": "Tengo un perro.",
+      "hu": "Van egy kutyám."
+    },
+    {
+      "id": "sent-A1-declarative-2",
+      "cat": "sentences",
+      "level": "A1",
+      "type": "declarative",
+      "es": "Vivo en Madrid.",
+      "hu": "Madridban élek."
+    },
+    {
+      "id": "sent-A1-declarative-3",
+      "cat": "sentences",
+      "level": "A1",
+      "type": "declarative",
+      "es": "El café está caliente.",
+      "hu": "A kávé forró."
+    },
+    {
+      "id": "sent-A1-declarative-4",
+      "cat": "sentences",
+      "level": "A1",
+      "type": "declarative",
+      "es": "Mi hermana estudia español.",
+      "hu": "A lánytestvérem spanyolul tanul."
+    },
+    {
+      "id": "sent-A1-question-1",
+      "cat": "sentences",
+      "level": "A1",
+      "type": "question",
+      "es": "¿Dónde vives?",
+      "hu": "Hol laksz?"
+    },
+    {
+      "id": "sent-A1-question-2",
+      "cat": "sentences",
+      "level": "A1",
+      "type": "question",
+      "es": "¿Cómo te llamas?",
+      "hu": "Hogy hívnak?"
+    },
+    {
+      "id": "sent-A1-question-3",
+      "cat": "sentences",
+      "level": "A1",
+      "type": "question",
+      "es": "¿Qué hora es?",
+      "hu": "Hány óra van?"
+    },
+    {
+      "id": "sent-A1-question-4",
+      "cat": "sentences",
+      "level": "A1",
+      "type": "question",
+      "es": "¿Tienes un libro?",
+      "hu": "Van könyved?"
+    },
+    {
+      "id": "sent-A1-exclamation-1",
+      "cat": "sentences",
+      "level": "A1",
+      "type": "exclamation",
+      "es": "¡Qué bonito!",
+      "hu": "Milyen szép!"
+    },
+    {
+      "id": "sent-A1-exclamation-2",
+      "cat": "sentences",
+      "level": "A1",
+      "type": "exclamation",
+      "es": "¡Qué frío!",
+      "hu": "Milyen hideg van!"
+    },
+    {
+      "id": "sent-A1-exclamation-3",
+      "cat": "sentences",
+      "level": "A1",
+      "type": "exclamation",
+      "es": "¡Muchas gracias!",
+      "hu": "Nagyon köszönöm!"
+    },
+    {
+      "id": "sent-A1-exclamation-4",
+      "cat": "sentences",
+      "level": "A1",
+      "type": "exclamation",
+      "es": "¡Qué alegría!",
+      "hu": "Micsoda öröm!"
+    },
+    {
+      "id": "sent-A2-declarative-1",
+      "cat": "sentences",
+      "level": "A2",
+      "type": "declarative",
+      "es": "Ayer fui al supermercado.",
+      "hu": "Tegnap elmentem a szupermarketbe."
+    },
+    {
+      "id": "sent-A2-declarative-2",
+      "cat": "sentences",
+      "level": "A2",
+      "type": "declarative",
+      "es": "Voy a estudiar esta tarde.",
+      "hu": "Ma délután tanulni fogok."
+    },
+    {
+      "id": "sent-A2-declarative-3",
+      "cat": "sentences",
+      "level": "A2",
+      "type": "declarative",
+      "es": "Mi padre trabaja cerca de casa.",
+      "hu": "Apám az otthonunk közelében dolgozik."
+    },
+    {
+      "id": "sent-A2-declarative-4",
+      "cat": "sentences",
+      "level": "A2",
+      "type": "declarative",
+      "es": "Nunca he estado en España.",
+      "hu": "Még sosem jártam Spanyolországban."
+    },
+    {
+      "id": "sent-A2-question-1",
+      "cat": "sentences",
+      "level": "A2",
+      "type": "question",
+      "es": "¿Qué vas a hacer mañana?",
+      "hu": "Mit fogsz csinálni holnap?"
+    },
+    {
+      "id": "sent-A2-question-2",
+      "cat": "sentences",
+      "level": "A2",
+      "type": "question",
+      "es": "¿Cuánto cuesta esta camisa?",
+      "hu": "Mennyibe kerül ez az ing?"
+    },
+    {
+      "id": "sent-A2-question-3",
+      "cat": "sentences",
+      "level": "A2",
+      "type": "question",
+      "es": "¿Has probado la paella?",
+      "hu": "Kóstoltad már a paellát?"
+    },
+    {
+      "id": "sent-A2-question-4",
+      "cat": "sentences",
+      "level": "A2",
+      "type": "question",
+      "es": "¿A qué hora sale el tren?",
+      "hu": "Hány órakor indul a vonat?"
+    },
+    {
+      "id": "sent-A2-exclamation-1",
+      "cat": "sentences",
+      "level": "A2",
+      "type": "exclamation",
+      "es": "¡Cuánto tiempo sin verte!",
+      "hu": "Milyen régen nem láttalak!"
+    },
+    {
+      "id": "sent-A2-exclamation-2",
+      "cat": "sentences",
+      "level": "A2",
+      "type": "exclamation",
+      "es": "¡Qué bien lo pasamos ayer!",
+      "hu": "Milyen jól éreztük magunkat tegnap!"
+    },
+    {
+      "id": "sent-A2-exclamation-3",
+      "cat": "sentences",
+      "level": "A2",
+      "type": "exclamation",
+      "es": "¡Qué rápido pasa el tiempo!",
+      "hu": "Milyen gyorsan telik az idő!"
+    },
+    {
+      "id": "sent-A2-exclamation-4",
+      "cat": "sentences",
+      "level": "A2",
+      "type": "exclamation",
+      "es": "¡Qué suerte tienes!",
+      "hu": "Milyen szerencsés vagy!"
+    },
+    {
+      "id": "sent-B1-declarative-1",
+      "cat": "sentences",
+      "level": "B1",
+      "type": "declarative",
+      "es": "Aunque estaba cansado, terminé el trabajo.",
+      "hu": "Bár fáradt voltam, befejeztem a munkát."
+    },
+    {
+      "id": "sent-B1-declarative-2",
+      "cat": "sentences",
+      "level": "B1",
+      "type": "declarative",
+      "es": "Espero que tengas un buen día.",
+      "hu": "Remélem, jó napod lesz."
+    },
+    {
+      "id": "sent-B1-declarative-3",
+      "cat": "sentences",
+      "level": "B1",
+      "type": "declarative",
+      "es": "Si tengo tiempo, te llamaré.",
+      "hu": "Ha lesz időm, felhívlak."
+    },
+    {
+      "id": "sent-B1-declarative-4",
+      "cat": "sentences",
+      "level": "B1",
+      "type": "declarative",
+      "es": "Me gustaría aprender a bailar.",
+      "hu": "Szeretnék megtanulni táncolni."
+    },
+    {
+      "id": "sent-B1-question-1",
+      "cat": "sentences",
+      "level": "B1",
+      "type": "question",
+      "es": "¿Qué harías si tuvieras más tiempo libre?",
+      "hu": "Mit tennél, ha több szabadidőd lenne?"
+    },
+    {
+      "id": "sent-B1-question-2",
+      "cat": "sentences",
+      "level": "B1",
+      "type": "question",
+      "es": "¿Sabes cuándo empieza la reunión?",
+      "hu": "Tudod, mikor kezdődik az értekezlet?"
+    },
+    {
+      "id": "sent-B1-question-3",
+      "cat": "sentences",
+      "level": "B1",
+      "type": "question",
+      "es": "¿Por qué no me avisaste antes?",
+      "hu": "Miért nem szóltál korábban?"
+    },
+    {
+      "id": "sent-B1-question-4",
+      "cat": "sentences",
+      "level": "B1",
+      "type": "question",
+      "es": "¿Qué me recomiendas que haga?",
+      "hu": "Mit javasolsz, mit tegyek?"
+    },
+    {
+      "id": "sent-B1-exclamation-1",
+      "cat": "sentences",
+      "level": "B1",
+      "type": "exclamation",
+      "es": "¡Qué alegría que hayas venido!",
+      "hu": "Micsoda öröm, hogy eljöttél!"
+    },
+    {
+      "id": "sent-B1-exclamation-2",
+      "cat": "sentences",
+      "level": "B1",
+      "type": "exclamation",
+      "es": "¡Ojalá podamos viajar pronto!",
+      "hu": "Bárcsak hamarosan utazhatnánk!"
+    },
+    {
+      "id": "sent-B1-exclamation-3",
+      "cat": "sentences",
+      "level": "B1",
+      "type": "exclamation",
+      "es": "¡No me digas que has perdido las llaves!",
+      "hu": "Ne mondd, hogy elvesztetted a kulcsokat!"
+    },
+    {
+      "id": "sent-B1-exclamation-4",
+      "cat": "sentences",
+      "level": "B1",
+      "type": "exclamation",
+      "es": "¡Qué pena que no puedas venir!",
+      "hu": "Milyen kár, hogy nem tudsz eljönni!"
+    },
+    {
+      "id": "sent-B2-declarative-1",
+      "cat": "sentences",
+      "level": "B2",
+      "type": "declarative",
+      "es": "Si hubiera estudiado más, habría aprobado el examen.",
+      "hu": "Ha többet tanultam volna, átmentem volna a vizsgán."
+    },
+    {
+      "id": "sent-B2-declarative-2",
+      "cat": "sentences",
+      "level": "B2",
+      "type": "declarative",
+      "es": "Por mucho que insistas, no cambiaré de opinión.",
+      "hu": "Bármennyire is erősködsz, nem változtatom meg a véleményem."
+    },
+    {
+      "id": "sent-B2-declarative-3",
+      "cat": "sentences",
+      "level": "B2",
+      "type": "declarative",
+      "es": "Te lo explicaré para que no haya malentendidos.",
+      "hu": "Elmagyarázom neked, hogy ne legyenek félreértések."
+    },
+    {
+      "id": "sent-B2-declarative-4",
+      "cat": "sentences",
+      "level": "B2",
+      "type": "declarative",
+      "es": "A pesar de las dificultades, conseguimos terminar el proyecto.",
+      "hu": "A nehézségek ellenére sikerült befejeznünk a projektet."
+    },
+    {
+      "id": "sent-B2-question-1",
+      "cat": "sentences",
+      "level": "B2",
+      "type": "question",
+      "es": "¿Hasta qué punto consideras acertada esta decisión?",
+      "hu": "Mennyire tartod helyesnek ezt a döntést?"
+    },
+    {
+      "id": "sent-B2-question-2",
+      "cat": "sentences",
+      "level": "B2",
+      "type": "question",
+      "es": "¿Qué habría ocurrido si no hubieras intervenido?",
+      "hu": "Mi történt volna, ha nem lépsz közbe?"
+    },
+    {
+      "id": "sent-B2-question-3",
+      "cat": "sentences",
+      "level": "B2",
+      "type": "question",
+      "es": "¿Podrías aclarar a qué te refieres exactamente?",
+      "hu": "Tisztáznád, pontosan mire gondolsz?"
+    },
+    {
+      "id": "sent-B2-question-4",
+      "cat": "sentences",
+      "level": "B2",
+      "type": "question",
+      "es": "¿No crees que sería mejor aplazar la reunión?",
+      "hu": "Nem gondolod, hogy jobb lenne elhalasztani az értekezletet?"
+    },
+    {
+      "id": "sent-B2-exclamation-1",
+      "cat": "sentences",
+      "level": "B2",
+      "type": "exclamation",
+      "es": "¡Quién hubiera imaginado que acabaríamos aquí!",
+      "hu": "Ki gondolta volna, hogy itt kötünk ki!"
+    },
+    {
+      "id": "sent-B2-exclamation-2",
+      "cat": "sentences",
+      "level": "B2",
+      "type": "exclamation",
+      "es": "¡Qué difícil resulta ponerse de acuerdo!",
+      "hu": "Milyen nehéz megegyezni!"
+    },
+    {
+      "id": "sent-B2-exclamation-3",
+      "cat": "sentences",
+      "level": "B2",
+      "type": "exclamation",
+      "es": "¡Ojalá hubiéramos llegado antes!",
+      "hu": "Bárcsak korábban érkeztünk volna!"
+    },
+    {
+      "id": "sent-B2-exclamation-4",
+      "cat": "sentences",
+      "level": "B2",
+      "type": "exclamation",
+      "es": "¡Cuánto me alegro de que todo haya salido bien!",
+      "hu": "Mennyire örülök, hogy minden jól alakult!"
+    },
+    {
+      "id": "sent-C1-declarative-1",
+      "cat": "sentences",
+      "level": "C1",
+      "type": "declarative",
+      "es": "Por mucho que se esfuerce, difícilmente obtendrá los resultados que esperaba.",
+      "hu": "Bármennyire is igyekszik, aligha éri el a remélt eredményeket."
+    },
+    {
+      "id": "sent-C1-declarative-2",
+      "cat": "sentences",
+      "level": "C1",
+      "type": "declarative",
+      "es": "De haberlo sabido, habría actuado de otro modo.",
+      "hu": "Ha tudtam volna, másként cselekedtem volna."
+    },
+    {
+      "id": "sent-C1-declarative-3",
+      "cat": "sentences",
+      "level": "C1",
+      "type": "declarative",
+      "es": "No cabe duda de que la medida tendrá repercusiones a largo plazo.",
+      "hu": "Kétségtelen, hogy az intézkedésnek hosszú távú következményei lesznek."
+    },
+    {
+      "id": "sent-C1-declarative-4",
+      "cat": "sentences",
+      "level": "C1",
+      "type": "declarative",
+      "es": "Conviene distinguir entre lo que se afirma y lo que se demuestra.",
+      "hu": "Érdemes különbséget tenni az állítás és a bizonyítás között."
+    },
+    {
+      "id": "sent-C1-question-1",
+      "cat": "sentences",
+      "level": "C1",
+      "type": "question",
+      "es": "¿En qué medida podría justificarse semejante actuación dadas las circunstancias?",
+      "hu": "A körülményekre tekintettel milyen mértékben lenne igazolható egy ilyen eljárás?"
+    },
+    {
+      "id": "sent-C1-question-2",
+      "cat": "sentences",
+      "level": "C1",
+      "type": "question",
+      "es": "¿Qué cabría hacer para evitar que se repita esta situación?",
+      "hu": "Mit lehetne tenni, hogy ez a helyzet ne ismétlődjön meg?"
+    },
+    {
+      "id": "sent-C1-question-3",
+      "cat": "sentences",
+      "level": "C1",
+      "type": "question",
+      "es": "¿Acaso no era previsible que surgieran discrepancias?",
+      "hu": "Vajon nem volt előre látható, hogy nézeteltérések adódnak?"
+    },
+    {
+      "id": "sent-C1-question-4",
+      "cat": "sentences",
+      "level": "C1",
+      "type": "question",
+      "es": "¿A qué obedece la falta de consenso entre las partes?",
+      "hu": "Minek tulajdonítható a felek közötti egyetértés hiánya?"
+    },
+    {
+      "id": "sent-C1-exclamation-1",
+      "cat": "sentences",
+      "level": "C1",
+      "type": "exclamation",
+      "es": "¡Qué poco habría cambiado la situación de haber intervenido antes!",
+      "hu": "Milyen keveset változott volna a helyzet, ha korábban közbelépett volna!"
+    },
+    {
+      "id": "sent-C1-exclamation-2",
+      "cat": "sentences",
+      "level": "C1",
+      "type": "exclamation",
+      "es": "¡Cuánta paciencia hace falta para afrontar semejantes contratiempos!",
+      "hu": "Mennyi türelem kell az ilyen nehézségek kezeléséhez!"
+    },
+    {
+      "id": "sent-C1-exclamation-3",
+      "cat": "sentences",
+      "level": "C1",
+      "type": "exclamation",
+      "es": "¡Quién pudiera prever todas las consecuencias de semejante decisión!",
+      "hu": "Bárcsak előre láthatnánk egy ilyen döntés összes következményét!"
+    },
+    {
+      "id": "sent-C1-exclamation-4",
+      "cat": "sentences",
+      "level": "C1",
+      "type": "exclamation",
+      "es": "¡Qué lejos queda aquella época en la que todo parecía sencillo!",
+      "hu": "Milyen távolinak tűnik az az idő, amikor minden egyszerűnek látszott!"
+    },
+    {
+      "id": "sent-C2-declarative-1",
+      "cat": "sentences",
+      "level": "C2",
+      "type": "declarative",
+      "es": "De no haber mediado circunstancias ajenas a nuestra voluntad, el desenlace habría sido sustancialmente distinto.",
+      "hu": "Ha nem léptek volna közbe az akaratunktól független körülmények, a végkifejlet lényegesen eltérő lett volna."
+    },
+    {
+      "id": "sent-C2-declarative-2",
+      "cat": "sentences",
+      "level": "C2",
+      "type": "declarative",
+      "es": "Sea cual fuere el motivo aducido, no cabe soslayar las consecuencias de lo resuelto.",
+      "hu": "Bármi legyen is a felhozott indok, nem lehet megkerülni a döntés következményeit."
+    },
+    {
+      "id": "sent-C2-declarative-3",
+      "cat": "sentences",
+      "level": "C2",
+      "type": "declarative",
+      "es": "Lejos de zanjar la controversia, el dictamen vino a poner de manifiesto nuevas contradicciones.",
+      "hu": "A szakvélemény a vita lezárása helyett új ellentmondásokra világított rá."
+    },
+    {
+      "id": "sent-C2-declarative-4",
+      "cat": "sentences",
+      "level": "C2",
+      "type": "declarative",
+      "es": "No por ser plausible una hipótesis ha de darse por probada.",
+      "hu": "Egy hipotézist nem kell pusztán hihetősége miatt bizonyítottnak tekinteni."
+    },
+    {
+      "id": "sent-C2-question-1",
+      "cat": "sentences",
+      "level": "C2",
+      "type": "question",
+      "es": "¿Hasta qué punto resultaría legítimo cuestionar la validez de una premisa cuya aceptación se da por descontada?",
+      "hu": "Mennyiben lenne jogos megkérdőjelezni egy olyan előfeltevés érvényességét, amelynek elfogadását magától értetődőnek tekintik?"
+    },
+    {
+      "id": "sent-C2-question-2",
+      "cat": "sentences",
+      "level": "C2",
+      "type": "question",
+      "es": "¿Cómo habría de conciliarse semejante pretensión con los principios que se invocan?",
+      "hu": "Hogyan lehetne összeegyeztetni egy ilyen igényt a hivatkozott elvekkel?"
+    },
+    {
+      "id": "sent-C2-question-3",
+      "cat": "sentences",
+      "level": "C2",
+      "type": "question",
+      "es": "¿Qué fundamentos permitirían sostener una tesis que a primera vista se antoja insostenible?",
+      "hu": "Milyen alapok tennék lehetővé egy első pillantásra tarthatatlannak tűnő tézis fenntartását?"
+    },
+    {
+      "id": "sent-C2-question-4",
+      "cat": "sentences",
+      "level": "C2",
+      "type": "question",
+      "es": "¿No sería cuando menos discutible atribuirle una intención que jamás manifestó?",
+      "hu": "Nem lenne legalábbis vitatható olyan szándékot tulajdonítani neki, amelyet soha nem nyilvánított ki?"
+    },
+    {
+      "id": "sent-C2-exclamation-1",
+      "cat": "sentences",
+      "level": "C2",
+      "type": "exclamation",
+      "es": "¡Quién habría de pensar que aquello que se reputaba inverosímil terminaría por convertirse en una realidad incontestable!",
+      "hu": "Ki gondolta volna, hogy az, amit hihetetlennek tartottak, végül vitathatatlan valósággá válik!"
+    },
+    {
+      "id": "sent-C2-exclamation-2",
+      "cat": "sentences",
+      "level": "C2",
+      "type": "exclamation",
+      "es": "¡Cuán vano habría sido aquel empeño de no haber contado con su respaldo!",
+      "hu": "Milyen hiábavaló lett volna az az erőfeszítés, ha nem számíthattunk volna a támogatására!"
+    },
+    {
+      "id": "sent-C2-exclamation-3",
+      "cat": "sentences",
+      "level": "C2",
+      "type": "exclamation",
+      "es": "¡Qué paradójico resulta que quienes abogaban por el cambio sean ahora sus principales detractores!",
+      "hu": "Milyen ellentmondásos, hogy akik a változásért szálltak síkra, most annak fő ellenzői!"
+    },
+    {
+      "id": "sent-C2-exclamation-4",
+      "cat": "sentences",
+      "level": "C2",
+      "type": "exclamation",
+      "es": "¡Cuántas vicisitudes hubimos de sortear antes de que fructificara aquel proyecto!",
+      "hu": "Mennyi viszontagságot kellett leküzdenünk, mielőtt az a projekt meghozta gyümölcsét!"
+    }
+  ]
+}

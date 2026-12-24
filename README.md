@@ -1,29 +1,12 @@
-# Ricsi a HÖK-ért – egyoldalas kampánygaléria
+# SpanishTrainer v0.1.0
 
-Az oldal jelenlegi, egyszerűsített változata: **egy kép és a hozzá tartozó blogjellegű szöveg**, a történetek között navigálva.
+Vanilla HTML/CSS/JS, static JSON, localStorage, PWA. No runtime dependencies. Serve over HTTPS or localhost (not file://). Vercel project kampany remains connected to this repo. Production deployment requires review and merge to main.
 
-## Eredet
-A felület a `f891dfe` GitHub-commit régi `image-modal` nézetére és annak 5 `story-*` HTML-sablonjára épül. A korábbi felugró ablakot az oldal állandó, központi szerkezetévé alakítottuk: `modal-top`, `modal-content`, `modal-media`, `modal-navigation`, `modal-story`.
+## Scope
+28 categories; 512 static entries, including 72 sentences across all 18 level/type combinations. Dynamic numbers 0–9999 and dates. Starter content only; CEFR estimates and translations require linguistic review and expansion. No subtopic taxonomy yet. Full original 5320+ goal is not met. Alternate answers are supported by schema but not broadly authored yet. No cross-device sync. SRS per translation direction. Offline after service worker install; closing all open tabs activates updates. JSON backup import replaces progress after confirmation.
 
-## Fájlok
-- `index.html` – az egyetlen oldal és az eredetileg is létező öt történetsablon.
-- `gallery-page.css` – a régi kétoszlopos blognézetből kialakított, reszponzív stílus.
-- `gallery-page.js` – előző/következő képek, nyílbillentyűk, mobilos swipe, `#kep-1` … `#kep-5` hivatkozások.
-- `assets/` – a meglévő öt kampányfotó, változatlanul.
+## Run
+Use any static HTTP server, e.g. python -m http.server 8000, then visit localhost:8000. No build. Test core with node tests/core.test.cjs.
 
-A korábbi sokmenüs és GTA IV-es fájlok továbbra is a repositoryban vannak, de az `index.html` nem tölti be őket. A Git history-ból teljesen visszaállíthatók.
-
-## Tartalom
-A régi történetsablonok **eredeti, Lorem ipsum helykitöltő szövegei** maradtak meg az egyoldalas nézetben. A megszűnt `#programom` aloldalra vezető hivatkozásokat eltávolítottuk. A kampányszövegeket véglegesítés előtt ki kell cserélni.
-
-## Képi működés
-Asztali nézeten balra nagy kép, jobbra hosszabb blogszöveg, mobilon egymás alatt. A képek `object-fit: contain` beállítással, levágás nélkül jelennek meg. Az `Előző` / `Következő` gombok egy új kép+szöveg párost töltenek be. A használat nem igényel JavaScript buildet vagy külső függőséget.
-
-## Képernyőmagassághoz igazítás (v2)
-A galéria a böngésző látható területét tölti ki (`100dvh`), nem görgethető. A fotó `object-fit: contain` beállítással levágás nélkül tölti ki a rendelkezésre álló teret. A hosszú blogszöveg a jobb oldali oszlopban külön görgethető, nincs szöveglapozó. Mobilon a kép újra felül, a szöveg alul látszik egyszerre; a szöveg saját, független görgetősávval olvasható, az oldal viszont nem görgethető. A képváltó gombok folyamatosan láthatók.
-
-## Mobil elrendezés (v3)
-Telefonon a kétoszlopos elrendezés két egymás alatti területté válik. A kép felül, a paginált blogszöveg közvetlenül alatta van. A korábbi mobilos Kép/Történet kapcsolót eltávolítottuk. Az egész oldal továbbra is 100dvh, a navigáció látható és a fotó nem vágódik le.
-
-## Szöveggörgetés (v4)
-A történetek most folyamatos szövegként jelennek meg a `#story-copy` elemben (`overflow-y:auto`). A korábbi szöveglapozó gombok és JavaScript-alapú tördelés megszűntek. A képek és az oldal helyben maradnak, és minden képváltáskor a szövegdoboz a tetejére áll. Telefonon a szöveg a kép alatt önállóan görgethető.
+## Verification
+Before production: check all 28 category filters; all modes and combined filters; both directions; save/reload; export/import; generated tasks; due review; offline reload in browser after SW ready; update/cache behavior; desktop and mobile layouts; installability. Browser end-to-end testing and linguistic review pending. Keep campaign snapshot on backup/kampany.
