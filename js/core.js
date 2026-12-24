@@ -8,7 +8,7 @@ const TrainerCore=(function coreFactory(){
  const units=["cero","uno","dos","tres","cuatro","cinco","seis","siete","ocho","nueve","diez","once","doce","trece","catorce","quince","dieciséis","diecisiete","dieciocho","diecinueve","veinte","veintiuno","veintidós","veintitrés","veinticuatro","veinticinco","veintiséis","veintisiete","veintiocho","veintinueve"],tens=["","","","treinta","cuarenta","cincuenta","sesenta","setenta","ochenta","noventa"],hundreds=["","ciento","doscientos","trescientos","cuatrocientos","quinientos","seiscientos","setecientos","ochocientos","novecientos"];
  function number(n){if(!Number.isInteger(n)||n<0||n>9999)throw Error("range");if(n<30)return units[n];if(n<100)return tens[Math.floor(n/10)]+(n%10?" y "+number(n%10):"");if(n===100)return "cien";if(n<1000)return hundreds[Math.floor(n/100)]+(n%100?" "+number(n%100):"");return (n<2000?"mil":number(Math.floor(n/1000))+" mil")+(n%1000?" "+number(n%1000):"")}
  const shuffle=(a)=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
- const filter=(items,cats,levels,types)=>items.filter(x=>cats.includes(x.cat)&&levels.includes(x.level)&&(x.cat!=="sentences"||types.includes(x.type)));
+ const filter=(items,cats,levels,types)=>items.filter(x=>cats.includes(x.cat)&&levels.includes(x.level)&&(!x.type||types.includes(x.type)));
  function hungarianNumber(n){
  if(!Number.isInteger(n)||n<0||n>9999)throw Error("range");
  const u=["nulla","egy","kettő","három","négy","öt","hat","hét","nyolc","kilenc"],t=["","","","harminc","negyven","ötven","hatvan","hetven","nyolcvan","kilencven"];
@@ -39,5 +39,38 @@ const TrainerCore=(function coreFactory(){
  if(state.mode==="order"&&state.complete&&e.key==="Enter"&&!state.button)return "checkorder";
  return null;
 }
- return {normalize,answer,review,number,hungarianNumber,numberAnswer,shuffle,filter,keyboardAction};
+ function translationIndex(items,normalize){
+ const maps={"hu-es":new Map(),"es-hu":new Map()};
+ const key=(x,v)=>(x.type||"")+"|"+normalize(v);
+ for(const x of items){
+  for(const [dir,from,to] of [["hu-es","hu","es"],["es-hu","es","hu"]]){
+   const f=[x[from],...(x["accepted_"+from]||[])],t=[x[to],...(x["accepted_"+to]||[])];
+   for(const p of f){const k=key(x,p);let set=maps[dir].get(k);if(!set)maps[dir].set(k,set=new Set());for(const v of t)set.add(v)}
+  }
+ }
+ return {get:(x,dir,prompt)=>[...(maps[dir].get(key(x,prompt))||[])]}
+}
+ function balancedQueue(q,limit=Infinity,randomize=a=>shuffle(a)){
+ const map=new Map();
+ for(const it of q){const cat=it.x.cat,src=it.x.source==="pattern"?"pattern":"other";if(!map.has(cat))map.set(cat,{pattern:[],other:[]});map.get(cat)[src].push(it)}
+ const groups=randomize([...map.values()]).map(g=>({pattern:randomize(g.pattern),other:randomize(g.other),turn:Math.random()<.5?"pattern":"other"}));
+ const out=[];let active=groups;
+ while(active.length&&out.length<limit){const next=[];for(const g of active){
+  if(out.length>=limit)break;
+  const first=g.turn,other=first==="pattern"?"other":"pattern";const a=g[first].length?first:other;
+  if(g[a].length){out.push(g[a].pop());g.turn=a==="pattern"?"other":"pattern"}
+  if(g.pattern.length||g.other.length)next.push(g)
+ }active=next}
+ return out
+}
+ function encodeProgress(s){
+ return {format:2,r:Object.fromEntries(Object.entries(s.reviews).map(([k,v])=>[k,[v.attempts,v.correct,v.incorrect,v.streak,v.stage,v.last,v.next,v.lastCorrect?1:0]])),d:s.days}
+}
+ function decodeProgress(s){
+ if(!s||s.format!==2)return s;
+ if(!s.r||typeof s.r!=="object"||!s.d||typeof s.d!=="object")return null;
+ const reviews={};for(const [k,v] of Object.entries(s.r)){if(!Array.isArray(v)||v.length!==8||!v.slice(0,7).every(n=>Number.isSafeInteger(n)&&n>=0)||![0,1].includes(v[7]))continue;reviews[k]={attempts:v[0],correct:v[1],incorrect:v[2],streak:v[3],stage:v[4],last:v[5],next:v[6],lastCorrect:!!v[7]}}
+ return {reviews,days:s.d}
+}
+ return {normalize,answer,review,number,hungarianNumber,numberAnswer,shuffle,filter,keyboardAction,translationIndex,balancedQueue,encodeProgress,decodeProgress};
 })();if(typeof module!=="undefined")module.exports=TrainerCore;else window.TrainerCore=TrainerCore;

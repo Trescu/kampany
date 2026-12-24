@@ -39,3 +39,5 @@ button.primary:hover,button.active:hover{filter:brightness(.93)}
 @media(max-width:350px){.grid{grid-template-columns:minmax(0,1fr)}.logo{padding:10px}.brand strong{font-size:16px}}
 @media(pointer:coarse){.keyhint{display:none}.check input{width:22px;height:22px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+.alternatives{display:block;margin-top:3px;overflow-wrap:anywhere}.dictrow{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,170px)}@media(max-width:600px){.dictrow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.dictrow .pill{grid-column:span 2}}
