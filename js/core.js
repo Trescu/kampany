@@ -25,5 +25,19 @@ const TrainerCore=(function coreFactory(){
  const aliases=[canonical];if(canonical.endsWith("kettő"))aliases.push(canonical.slice(0,-5)+"két");if(n===0)aliases.push("zéró");
  return aliases.includes(a)?"correct":aliases.some(x=>x.normalize("NFD").replace(/\p{M}/gu,"")===a.normalize("NFD").replace(/\p{M}/gu,""))?"accent":"wrong";
 }
- return {normalize,answer,review,number,hungarianNumber,numberAnswer,shuffle,filter};
+ function keyboardAction(e,state){
+ if(!state||e.isComposing||e.keyCode===229||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey)return null;
+ if(e.key==="Enter"&&e.repeat)return "ignore";
+ if(e.repeat||state.editable||state.outside)return null;
+ if(state.result){if(e.key==="Enter"&&!state.button)return "next";return null}
+ if(state.mode==="choice"&&/^[1-4]$/.test(e.key)&&Number(e.key)<=state.choiceCount)return "choice-"+(Number(e.key)-1);
+ if(state.mode==="cards"){
+  if(state.revealed&&e.key==="1")return "rate-0";
+  if(state.revealed&&e.key==="2")return "rate-1";
+  if(!state.revealed&&(e.key==="Enter"||e.key===" ")&&!state.button)return "reveal";
+ }
+ if(state.mode==="order"&&state.complete&&e.key==="Enter"&&!state.button)return "checkorder";
+ return null;
+}
+ return {normalize,answer,review,number,hungarianNumber,numberAnswer,shuffle,filter,keyboardAction};
 })();if(typeof module!=="undefined")module.exports=TrainerCore;else window.TrainerCore=TrainerCore;
