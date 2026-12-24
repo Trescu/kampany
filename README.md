@@ -1,4 +1,4 @@
-# SpanishTrainer v0.1.0
+# SpanishTrainer v0.1.1
 
 Vanilla HTML/CSS/JS, static JSON, localStorage, PWA. No runtime dependencies. Serve over HTTPS or localhost (not file://). Vercel project kampany remains connected to this repo. Production deployment requires review and merge to main.
 
@@ -10,3 +10,6 @@ Use any static HTTP server, e.g. python -m http.server 8000, then visit localhos
 
 ## Verification
 Before production: check all 28 category filters; all modes and combined filters; both directions; save/reload; export/import; generated tasks; due review; offline reload in browser after SW ready; update/cache behavior; desktop and mobile layouts; installability. Browser end-to-end testing and linguistic review pending. Keep campaign snapshot on backup/kampany.
+
+## v0.1.1
+Number answers in Spanish → Hungarian accept both digits and Hungarian number words (0–9999), including two/kettő/két variants. Existing saved results are unchanged. Cache version bumped; browser retest pending.
