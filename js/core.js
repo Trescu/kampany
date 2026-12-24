@@ -72,5 +72,8 @@ const TrainerCore=(function coreFactory(){
  const reviews={};for(const [k,v] of Object.entries(s.r)){if(!Array.isArray(v)||v.length!==8||!v.slice(0,7).every(n=>Number.isSafeInteger(n)&&n>=0)||![0,1].includes(v[7]))continue;reviews[k]={attempts:v[0],correct:v[1],incorrect:v[2],streak:v[3],stage:v[4],last:v[5],next:v[6],lastCorrect:!!v[7]}}
  return {reviews,days:s.d}
 }
- return {normalize,answer,review,number,hungarianNumber,numberAnswer,shuffle,filter,keyboardAction,translationIndex,balancedQueue,encodeProgress,decodeProgress};
+ function isCardinalItem(x){return x?.cat==="numbers"&&/^\d+$/.test(x.hu)&&Number(x.hu)<=9999}
+ function numberLevel(n){return n<=100?"A1":n<=999?"A2":"B1"}
+ function countingQueue(end,direction,makeItem){if(!Number.isInteger(end)||end<0||end>9999||!["hu-es","es-hu","mixed"].includes(direction))return [];return Array.from({length:end+1},(_,n)=>({x:makeItem(n),dir:direction==="mixed"?(n%2?"es-hu":"hu-es"):direction}))}
+ return {normalize,answer,review,number,hungarianNumber,numberAnswer,shuffle,filter,keyboardAction,translationIndex,balancedQueue,encodeProgress,decodeProgress,isCardinalItem,numberLevel,countingQueue};
 })();if(typeof module!=="undefined")module.exports=TrainerCore;else window.TrainerCore=TrainerCore;

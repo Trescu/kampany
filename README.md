@@ -1,4 +1,4 @@
-# SpanishTrainer v0.2.0
+# SpanishTrainer v0.2.1
 
 Vanilla HTML/CSS/JS, static JSON, localStorage, PWA. No runtime dependencies. Serve over HTTPS or localhost (not file://). Vercel project kampany remains connected to this repo. Production deployment requires review and merge to main.
 
@@ -19,3 +19,6 @@ Spanish-inspired warm palette, semantic feedback, mobile touch targets, responsi
 
 ## v0.2.0
 Romance and compliments with masculine/feminine accepted variants, declarations, questions and exclamations. Six static content packs, offline cached. Counts verified by tests. Browser E2E and language proofreading pending; preview only. Source distribution: 2,062 individually assembled entries and 10,044 pattern-based practice entries, 12,106 total.
+
+## v0.2.1
+Numbers and quantities: sequential counting from zero up to the chosen endpoint; random generator retained; all 0–100 cardinal numbers available in the dictionary; ordinals, portions, units, fractions, percentages, arithmetic, statistics and advanced quantitative terminology. Numeric validation limited to cardinal-number entries, preserving lexical grading for quantity terms. Existing IDs retained. Browser verification pending.
