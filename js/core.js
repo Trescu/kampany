@@ -8,7 +8,9 @@ const TrainerCore=(function coreFactory(){
  const units=["cero","uno","dos","tres","cuatro","cinco","seis","siete","ocho","nueve","diez","once","doce","trece","catorce","quince","dieciséis","diecisiete","dieciocho","diecinueve","veinte","veintiuno","veintidós","veintitrés","veinticuatro","veinticinco","veintiséis","veintisiete","veintiocho","veintinueve"],tens=["","","","treinta","cuarenta","cincuenta","sesenta","setenta","ochenta","noventa"],hundreds=["","ciento","doscientos","trescientos","cuatrocientos","quinientos","seiscientos","setecientos","ochocientos","novecientos"];
  function number(n){if(!Number.isInteger(n)||n<0||n>9999)throw Error("range");if(n<30)return units[n];if(n<100)return tens[Math.floor(n/10)]+(n%10?" y "+number(n%10):"");if(n===100)return "cien";if(n<1000)return hundreds[Math.floor(n/100)]+(n%100?" "+number(n%100):"");return (n<2000?"mil":number(Math.floor(n/1000))+" mil")+(n%1000?" "+number(n%1000):"")}
  const shuffle=(a)=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
- const filter=(items,cats,levels,types)=>items.filter(x=>cats.includes(x.cat)&&levels.includes(x.level)&&(!x.type||types.includes(x.type)));
+ function inTopic(x,cat){return x.cat===cat||!!x.relatedTopics?.[cat]}
+ function topicViews(x,cats){const out=[];if(cats.includes(x.cat))out.push(x);for(const [cat,subtopic] of Object.entries(x.relatedTopics||{})){if(cat!==x.cat&&cats.includes(cat))out.push({...x,cat,subtopic})}return out}
+ function filter(items,cats,levels,types,subtopic="all"){const out=[];for(const x of items){if(!levels.includes(x.level)||(x.type&&!types.includes(x.type)))continue;const view=topicViews(x,cats).find(v=>subtopic==="all"||v.subtopic===subtopic);if(view)out.push(view)}return out}
  function hungarianNumber(n){
  if(!Number.isInteger(n)||n<0||n>9999)throw Error("range");
  const u=["nulla","egy","kettő","három","négy","öt","hat","hét","nyolc","kilenc"],t=["","","","harminc","negyven","ötven","hatvan","hetven","nyolcvan","kilencven"];
@@ -75,5 +77,5 @@ const TrainerCore=(function coreFactory(){
  function isCardinalItem(x){return x?.cat==="numbers"&&/^\d+$/.test(x.hu)&&Number(x.hu)<=9999}
  function numberLevel(n){return n<=100?"A1":n<=999?"A2":"B1"}
  function countingQueue(end,direction,makeItem){if(!Number.isInteger(end)||end<0||end>9999||!["hu-es","es-hu","mixed"].includes(direction))return [];return Array.from({length:end+1},(_,n)=>({x:makeItem(n),dir:direction==="mixed"?(n%2?"es-hu":"hu-es"):direction}))}
- return {normalize,answer,review,number,hungarianNumber,numberAnswer,shuffle,filter,keyboardAction,translationIndex,balancedQueue,encodeProgress,decodeProgress,isCardinalItem,numberLevel,countingQueue};
+ return {normalize,answer,review,number,hungarianNumber,numberAnswer,shuffle,filter,keyboardAction,translationIndex,balancedQueue,encodeProgress,decodeProgress,isCardinalItem,numberLevel,countingQueue,inTopic,topicViews};
 })();if(typeof module!=="undefined")module.exports=TrainerCore;else window.TrainerCore=TrainerCore;

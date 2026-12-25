@@ -1,4 +1,4 @@
-# SpanishTrainer v0.2.1
+# SpanishTrainer v0.2.2
 
 Vanilla HTML/CSS/JS, static JSON, localStorage, PWA. No runtime dependencies. Serve over HTTPS or localhost (not file://). Vercel project kampany remains connected to this repo. Production deployment requires review and merge to main.
 
@@ -22,3 +22,6 @@ Romance and compliments with masculine/feminine accepted variants, declarations,
 
 ## v0.2.1
 Numbers and quantities: sequential counting from zero up to the chosen endpoint; random generator retained; all 0–100 cardinal numbers available in the dictionary; ordinals, portions, units, fractions, percentages, arithmetic, statistics and advanced quantitative terminology. Numeric validation limited to cardinal-number entries, preserving lexical grading for quantity terms. Existing IDs retained. Browser verification pending.
+
+## v0.2.2
+30 categories; 12881 unique static learning items. Tools and everyday implements: 395 entries (365 new, 30 linked existing). Shared identifiers and progress; overlapping topics do not duplicate dictionary entries or mixed practice queue items. Knife, fork, spoon and broom reclassified A1. Advanced levels are pedagogical estimates, not official CEFR. Browser and linguistic verification pending.
