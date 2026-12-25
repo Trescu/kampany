@@ -41,3 +41,4 @@ button.primary:hover,button.active:hover{filter:brightness(.93)}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 
 .alternatives{display:block;margin-top:3px;overflow-wrap:anywhere}.dictrow{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,170px)}@media(max-width:600px){.dictrow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.dictrow .pill{grid-column:span 2}}
+.practice-preview{border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;background:var(--bg);padding:12px;margin:12px 0}.practice-preview p{margin:4px 0}.practice-preview p:empty{display:none}

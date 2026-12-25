@@ -77,5 +77,35 @@ const TrainerCore=(function coreFactory(){
  function isCardinalItem(x){return x?.cat==="numbers"&&/^\d+$/.test(x.hu)&&Number(x.hu)<=9999}
  function numberLevel(n){return n<=100?"A1":n<=999?"A2":"B1"}
  function countingQueue(end,direction,makeItem){if(!Number.isInteger(end)||end<0||end>9999||!["hu-es","es-hu","mixed"].includes(direction))return [];return Array.from({length:end+1},(_,n)=>({x:makeItem(n),dir:direction==="mixed"?(n%2?"es-hu":"hu-es"):direction}))}
- return {normalize,answer,review,number,hungarianNumber,numberAnswer,shuffle,filter,keyboardAction,translationIndex,balancedQueue,encodeProgress,decodeProgress,isCardinalItem,numberLevel,countingQueue,inTopic,topicViews};
+ function practiceItems(items,cfg){
+ const cats=cfg.cats||[], levels=cfg.levels||[], selected=cfg.types||[], allTypes=["declarative","question","exclamation"];
+ const special=new Set(["expressions","proverbs","romance"]),review=["srs","mistakes"].includes(cfg.mode), sentenceMode=["order","fill","translate"].includes(cfg.mode);
+ if(sentenceMode&&!selected.length)return [];
+ const phrase=x=>x.practiceKind==="expression"||x.id.startsWith("action-")||special.has(x.cat)&&!x.type&&x.practiceKind!=="word";
+ const native=x=>x.nativeExpression||phrase(x)&&!x.type;
+ const bases=x=>x.practiceBases||(x.source==="pattern"?["expression"]:["word"]);
+ const out=[];
+ for(const x of items){
+  if(!levels.includes(x.level)||(cfg.source&&cfg.source!=="all"&&x.source!==cfg.source))continue;
+  for(const v of topicViews(x,cats)){
+   if(cfg.subtopic&&cfg.subtopic!=="all"&&v.subtopic!==cfg.subtopic)continue;
+   if(review){if(x.type&&selected.length&&!selected.includes(x.type))continue;out.push(v);break}
+   const asSentence=selected.length>0||v.cat==="sentences";
+   if(asSentence){if(!x.type||!(selected.length?selected:allTypes).includes(x.type)||!bases(x).includes(cfg.expressions?"expression":"word"))continue;}
+   else if(special.has(v.cat)){if(!native(x)&&!(x.practiceKind==="word"&&!x.type&&!cfg.expressions))continue;}
+   else if(x.type||phrase(x)!==!!cfg.expressions)continue;
+   out.push(v);break
+  }
+ }
+ return out
+}
+ function practiceDescription(cfg){
+ if(["number","date","counting"].includes(cfg.mode))return "Generált feladatok · a speciális gyakorlási mód szabályai szerint";
+ if(["mistakes","srs"].includes(cfg.mode))return "Korábbi válaszok ismétlése · minden kiválasztott tartalomfajta";
+ const types=cfg.types||[];
+ const special=(cfg.cats||[]).some(c=>["expressions","proverbs","romance","sentences"].includes(c));
+ if(types.length)return cfg.expressions?"Kifejezésekből épített mondatok":"Szókincsre épülő mondatok";
+ return (cfg.expressions?"Önálló tematikus kifejezések":"Önálló szótári elemek")+(special?" · a kifejezés- és mondattémák saját alapanyagával":"")
+}
+ return {normalize,answer,review,number,hungarianNumber,numberAnswer,shuffle,filter,keyboardAction,translationIndex,balancedQueue,encodeProgress,decodeProgress,isCardinalItem,numberLevel,countingQueue,inTopic,topicViews,practiceItems,practiceDescription};
 })();if(typeof module!=="undefined")module.exports=TrainerCore;else window.TrainerCore=TrainerCore;

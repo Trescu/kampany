@@ -1,4 +1,4 @@
-# SpanishTrainer v0.2.2
+# SpanishTrainer v0.3.0
 
 Vanilla HTML/CSS/JS, static JSON, localStorage, PWA. No runtime dependencies. Serve over HTTPS or localhost (not file://). Vercel project kampany remains connected to this repo. Production deployment requires review and merge to main.
 
@@ -25,3 +25,6 @@ Numbers and quantities: sequential counting from zero up to the chosen endpoint;
 
 ## v0.2.2
 30 categories; 12881 unique static learning items. Tools and everyday implements: 395 entries (365 new, 30 linked existing). Shared identifiers and progress; overlapping topics do not duplicate dictionary entries or mixed practice queue items. Knife, fork, spoon and broom reclassified A1. Advanced levels are pedagogical estimates, not official CEFR. Browser and linguistic verification pending.
+
+## v0.3.0 – A1 foundation
+30 topics, 13,297 unique static items, 416 new curated items (352 new sentences). A1: standalone word / phrase and all three sentence types with word-based or expression-based selection per topic. Explicit sentence bases; native phrase topics retain their own utterances and sentence topic retains sentences. No sentence types selected by default. Curated source default; experimental generated patterns optional. Sentence-only exercise modes require a sentence type. SRS/mistake modes retain access to all selected content when entered from review. Live count and coverage warning, disabled start for empty selection. Default session 50 tasks to cover all 30 topics when all selected. A1 content and filter logic tested; browser/mobile/offline verification and language proofreading pending. Not every vocabulary item has a dedicated sentence; curated examples establish foundation. Higher-level coverage not guaranteed for every combination.
